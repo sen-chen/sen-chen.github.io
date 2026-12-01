@@ -57,6 +57,20 @@
       "topics": ["supply-chain", "analysis"]
     },
     {
+      "id": "paper-mkmaster",
+      "title": "MkMaster: A Comprehensive Framework for Automated Detection and Impact Assessment of Secret Leakage in Mini-Apps",
+      "authorsHtml": "Yicheng Guo, Sen Zhang, <strong>Sen Chen</strong>, Likun Liu, Zhichao Hu, Mengmeng Ge, and Xiangzhan Yu",
+      "venue": "TSE 2026, CCF-A",
+      "details": "Accepted for publication in IEEE Transactions on Software Engineering.",
+      "acceptanceYear": 2026,
+      "publicationYear": null,
+      "href": null,
+      "award": null,
+      "topics": [
+        "analysis"
+      ]
+    },
+    {
       "id": "paper-forthcoming-1",
       "title": "Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources",
       "authorsHtml": "Wenjing Dang, Lvye Zhang, Lingxiao Wang, Kaixuan Li, Mengyao Zhao, Xiaohong Li, and <strong>Sen Chen*</strong>",
