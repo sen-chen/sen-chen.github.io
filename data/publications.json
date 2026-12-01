@@ -57,6 +57,21 @@
       "topics": ["supply-chain", "analysis"]
     },
     {
+      "id": "paper-llm-app-supply-chain",
+      "title": "Towards Characterizing the Supply Chain and Risks of Large Language Model Applications",
+      "authorsHtml": "Yujie Ma, Lili Quan, Xiaofei Xie, Qiang Hu, Jiongchi Yu, Yao Zhang, Hao Liu, <strong>Sen Chen</strong>, and Yves Le Traon",
+      "venue": "TSE 2026, CCF-A",
+      "details": "Accepted for publication in IEEE Transactions on Software Engineering.",
+      "acceptanceYear": 2026,
+      "publicationYear": null,
+      "href": null,
+      "award": null,
+      "topics": [
+        "supply-chain",
+        "ai"
+      ]
+    },
+    {
       "id": "paper-mkmaster",
       "title": "MkMaster: A Comprehensive Framework for Automated Detection and Impact Assessment of Secret Leakage in Mini-Apps",
       "authorsHtml": "Yicheng Guo, Sen Zhang, <strong>Sen Chen</strong>, Likun Liu, Zhichao Hu, Mengmeng Ge, and Xiangzhan Yu",
