@@ -18,6 +18,7 @@
   "papers": [
     {
       "id": "paper-web-poc-preprint",
+      "doi": "10.48550/arXiv.2510.10148",
       "title": "A Systematic Study on Generating Web Vulnerability Proof-of-Concepts Using Large Language Models",
       "authorsHtml": "Mengyao Zhao, Kaixuan Li, Lyuye Zhang, Wenjing Dang, Chenggong Ding, <strong>Sen Chen*</strong>, and Zheli Liu",
       "venue": "Preprint",
@@ -34,6 +35,7 @@
     },
     {
       "id": "paper-poc-usability-preprint",
+      "doi": "10.48550/arXiv.2510.18448",
       "title": "Real-World Usability of Vulnerability Proof-of-Concepts: A Comprehensive Study",
       "authorsHtml": "Wenjing Dang, Kaixuan Li, <strong>Sen Chen<sup>*</sup></strong>, Zhenwei Zhuo, Lyuye Zhang, and Zheli Liu",
       "venue": "Preprint, 2025",
@@ -46,6 +48,7 @@
     },
     {
       "id": "paper-vfarche-preprint",
+      "doi": "10.48550/arXiv.2506.18050",
       "title": "VFArchē: A Dual-Mode Framework for Locating Vulnerable Functions in Open-Source Software",
       "authorsHtml": "Lyuye Zhang, Jian Zhang, Kaixuan Li, Chong Wang, Chengwei Liu, Jiahui Wu, <strong>Sen Chen</strong>, Yaowen Zheng, and Yang Liu",
       "venue": "Preprint, 2025",
@@ -87,6 +90,7 @@
     },
     {
       "id": "paper-forthcoming-1",
+      "doi": "10.1109/TIFS.2026.3744620",
       "title": "Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources",
       "authorsHtml": "Wenjing Dang, Lvye Zhang, Lingxiao Wang, Kaixuan Li, Mengyao Zhao, Xiaohong Li, and <strong>Sen Chen*</strong>",
       "venue": "TIFS 2026, CCF-A",
@@ -118,6 +122,7 @@
     },
     {
       "id": "paper-forthcoming-3",
+      "doi": "10.1145/3844178.3844647",
       "title": "Vulnerability Proof-of-Concepts in Software Supply Chain: Real-World Usage Scenarios from the Perspective of Migration",
       "authorsHtml": "Wenjing Dang, Xiaohong Li, and <strong>Sen Chen*</strong>",
       "venue": "SWGeno 2026, CCF-A Workshop",
@@ -133,6 +138,7 @@
     },
     {
       "id": "paper-forthcoming-4",
+      "doi": "10.1145/3844178.3844648",
       "title": "Seeing the Forest: A Taxonomy-Guided Analysis and Improvement of Malicious PyPI Package Detectors",
       "authorsHtml": "Zibo Liu, Junjie Wang, and <strong>Sen Chen*</strong>",
       "venue": "SWGeno 2026, CCF-A Workshop",
@@ -148,6 +154,7 @@
     },
     {
       "id": "paper-forthcoming-5",
+      "doi": "10.1145/3832783.3837455",
       "title": "One Is Not Enough: The Untold Story of Multiple Security Patches for One Vulnerability",
       "authorsHtml": "Fangyuan Zhang, Lyuye Zhang, Lingling Fan, Chengwei Liu, Yinan Li, Liang Huang, Yang Liu, Zheli Liu, and <strong>Sen Chen</strong>",
       "venue": "ASE 2026, CCF-A",
@@ -163,6 +170,7 @@
     },
     {
       "id": "paper-forthcoming-6",
+      "doi": "10.13328/j.cnki.jos.007726",
       "title": "AIntel-Agent: A Threat Intelligence-Driven Multi-Agent Android Anti-Runtime Analysis Method",
       "authorsHtml": "Xinpeng Yan, Xiangyu Zhang, Lingling Fan, Yucheng Su, <strong>Sen Chen</strong>, Zheli Liu, and Xiaochun Cao",
       "venue": "JoS 2026, CCF-A",
@@ -179,6 +187,7 @@
     },
     {
       "id": "paper-forthcoming-7",
+      "doi": "10.1145/3832186",
       "title": "\"You are deceived in the pocket\" —— Intrusive Advertisements in Mobile Applications: An Exploratory Study",
       "authorsHtml": "Miaoying Cai, Dongsun Kim, Lingling Fan, Xiangyu Zhang, and <strong>Sen Chen</strong>",
       "venue": "ISSTA 2026, CCF-A",
@@ -193,6 +202,7 @@
     },
     {
       "id": "paper-forthcoming-8",
+      "doi": "10.1109/TMC.2026.3673942",
       "title": "Knowledge is Power: A Knowledge Graph-Based Approach for Mobile Malware Traceability Analysis",
       "authorsHtml": "Yao Zhang, Guangquan Xu, Ruitao Feng, Xiaohong Li, <strong>Sen Chen</strong>, Zhenchang Xing, Yude Bai, Yongqiang Lyu, Wei Gong, Xibin Zhao",
       "venue": "TMC 2026, CCF-A",
@@ -208,6 +218,7 @@
     },
     {
       "id": "paper-forthcoming-9",
+      "doi": "10.1109/TSE.2026.3668096",
       "title": "CodeS+: Towards Assessing the Generalization Ability of Code Models Under Distribution Shift",
       "authorsHtml": "Ziyue Shi, Junjie Wang, Yuejun Guo, Xiaofei Xie, Qiang Hu, Maxime Cordy, <strong>Sen Chen</strong>, Mike Papadakis, Yves Le Traon, and Yongqiang Lyu",
       "venue": "TSE 2026, CCF-A",
@@ -222,6 +233,7 @@
     },
     {
       "id": "paper-c62",
+      "doi": "10.1145/3797065",
       "title": "GadgetHunter: Region-Based Neuro-Symbolic Detection of Java Deserialization Vulnerabilities",
       "authorsHtml": "Kaixuan Li, Jian Zhang, Chong Wang, <strong>Sen Chen</strong>, Zong Cao, Min Zhang, and Yang Liu",
       "venue": "FSE 2026, CCF-A",
@@ -237,6 +249,7 @@
     },
     {
       "id": "paper-forthcoming-11",
+      "doi": "10.1109/TSE.2026.3678424",
       "title": "DeepFWI: Identifying Bug-Sensitive Warnings with Multi-Modal Code-Warning Semantics",
       "authorsHtml": "Han Liu, Jian Zhang, Cen Zhang, Xiaohan Zhang, Kaixuan Li, <strong>Sen Chen</strong>, Shang-Wei Lin, Yixiang Chen, Xinghua Li, and Yang Liu",
       "venue": "TSE 2026, CCF-A",
@@ -251,6 +264,7 @@
     },
     {
       "id": "paper-c61",
+      "doi": "10.1145/3744916.3773223",
       "title": "Towards Understanding and Characterizing Vulnerabilities in Intelligent Connected Vehicles through Real-World Exploits",
       "authorsHtml": "Yuelin Wang, Yuqiao Ning, Yanbang Sun, Xiaofei Xie, Zhihua Xie, Yang Chen, Zhen Guo, Shihao Xue, Junjie Wang, and <strong>Sen Chen</strong>",
       "venue": "ICSE 2026, CCF-A",
@@ -266,6 +280,7 @@
     },
     {
       "id": "paper-c60",
+      "doi": "10.1109/SANER67736.2026.00054",
       "title": "Scratching the Iceberg: Unveiling the Outdated Third-Party Native Libraries in Android Apps",
       "authorsHtml": "Shiyang Zhang, Chengwei Liu, <strong>Sen Chen<sup>*</sup></strong>, Lyuye Zhang, and Yang Liu",
       "venue": "SANER 2026, CCF-B",
@@ -281,6 +296,7 @@
     },
     {
       "id": "paper-j23",
+      "doi": "10.1109/TSE.2025.3626788",
       "title": "FCGHUNTER: Towards Evaluating Robustness of Graph-Based Android Malware Detection",
       "authorsHtml": "Shiwen Song, Xiaofei Xie, Ruitao Feng, Qi Guo, and <strong>Sen Chen</strong>",
       "venue": "TSE 2025, CCF-A",
@@ -296,10 +312,11 @@
     },
     {
       "id": "paper-c59",
+      "doi": "10.1145/3719027.3765207",
       "title": "ForeDroid: Scenario-Aware Analysis for Android Malware Detection and Explanation",
       "authorsHtml": "Jiaming Li<sup>#</sup>, <strong>Sen Chen<sup>#*</sup></strong>, Chunlian Wu, Yuxin Zhang, and Lingling Fan",
       "venue": "CCS 2025, CCF-A",
-      "details": "The ACM Conference on Computer and Communications Security, Salt Lake City, UT, USA, October 2025, Pages: 1379–1393.",
+      "details": "The ACM Conference on Computer and Communications Security, Taipei, Taiwan, Pages: 1379–1393.",
       "acceptanceYear": 2025,
       "publicationYear": null,
       "href": "./pdf/C59-CCS2025-ForeDroid Scenario-Aware Analysis for Android Malware Detection and Explanation.pdf",
@@ -311,6 +328,7 @@
     },
     {
       "id": "paper-c58",
+      "doi": "10.1109/ASE63991.2025.00050",
       "title": "GlassWing: A Tailored Static Analysis Approach for Flutter Android Apps",
       "authorsHtml": "Xiangyu Zhang, Yucheng Su, Lingling Fan, Miaoying Cai, and <strong>Sen Chen</strong>",
       "venue": "ASE 2025, CCF-A",
@@ -325,6 +343,7 @@
     },
     {
       "id": "paper-c57",
+      "doi": "10.1109/ASEW67777.2025.00028",
       "title": "DroidNative: A Greedy-Constructed Large-Scale Indexing for Android Native Libraries",
       "authorsHtml": "Shiyang Zhang, Chengwei Liu, <strong>Sen Chen<sup>*</sup></strong>, Lyuye Zhang, and Yang Liu",
       "venue": "A-Mobile 2025, CCF-A Workshop",
@@ -339,6 +358,7 @@
     },
     {
       "id": "paper-j23-jos",
+      "doi": "10.13328/j.cnki.jos.007477",
       "title": "HarmonyFlow: A static analysis framework for HarmonyOS applications based on Ark Panda IR",
       "authorsHtml": "Yue Wang, <strong>Sen Chen<sup>*</sup></strong>, Jiaming Li, Wenjing Dang, Renchao Chai, Ziyue Shi, and Li Li",
       "venue": "JoS 2025, CCF-A",
@@ -353,6 +373,7 @@
     },
     {
       "id": "paper-j22",
+      "doi": "10.1109/TSE.2025.3586411",
       "title": "Open Source, Hidden Costs: A Systematic Literature Review on OSS License Management",
       "authorsHtml": "Boyuan Li, Chengwei Liu, Lingling Fan, <strong>Sen Chen</strong>, Zhenlin Zhang, and Zheli Liu",
       "venue": "TSE 2025, CCF-A",
@@ -367,6 +388,7 @@
     },
     {
       "id": "paper-c56",
+      "doi": "10.1145/3696630.3728525",
       "title": "Drop the Golden Apples: Identifying Third-Party Reuse by DB-Less Software Composition Analysis",
       "authorsHtml": "Lyuye Zhang, Chengwei Liu, Jiahui Wu, Shiyang Zhang, Chengyue Liu, Zhengzi Xu, <strong>Sen Chen</strong>, and Yang Liu",
       "venue": "FSE 2025, CCF-A, Companion",
@@ -382,6 +404,7 @@
     },
     {
       "id": "paper-j21",
+      "doi": "10.1145/3715909",
       "title": "Beyond Decision: Android Malware Description Generation through Profiling Malicious Behavior Trajectory",
       "authorsHtml": "Chunlian Wu, <strong>Sen Chen<sup>*</sup></strong>, Jiaming Li, Renchao Chai, Lingling Fan, Xiaofei Xie, and Ruitao Feng",
       "venue": "TOSEM 2025, CCF-A",
@@ -396,6 +419,7 @@
     },
     {
       "id": "paper-c55",
+      "doi": "10.1145/3696410.3714649",
       "title": "TensorJSFuzz: Effective Testing of Web-Based Deep Learning Frameworks via Input-Constraint Extraction",
       "authorsHtml": "Lili Quan, Xiaofei Xie, Qianyu Guo, Lingxiao Jiang, <strong>Sen Chen<sup>*</sup></strong>, Junjie Wang, and Xiaohong Li",
       "venue": "WWW 2025, CCF-A",
@@ -411,6 +435,7 @@
     },
     {
       "id": "paper-c54",
+      "doi": "10.1109/ICSE55347.2025.00235",
       "title": "Dissecting Global Search: A Simple yet Effective Method to Boost Individual Discrimination Testing and Repair",
       "authorsHtml": "Lili Quan, Tianlin Li, Xiaofei Xie, Zhenpeng Chen, <strong>Sen Chen</strong>, Lingxiao Jiang, and Xiaohong Li",
       "venue": "ICSE 2025, CCF-A",
@@ -425,6 +450,7 @@
     },
     {
       "id": "paper-c53",
+      "doi": "10.1109/ICSE55347.2025.00093",
       "title": "Scenario-Driven and Context-Aware Automated Accessibility Testing for Android Apps",
       "authorsHtml": "Yuxin Zhang, <strong>Sen Chen<sup>*</sup></strong>, Xiaofei Xie, Zibo Liu, and Lingling Fan",
       "venue": "ICSE 2025, CCF-A",
@@ -439,6 +465,7 @@
     },
     {
       "id": "paper-c52",
+      "doi": "10.1109/ICPC66645.2025.00013",
       "title": "CalmDroid: Core-Set Based Active Learning for Multi-Label Android Malware Detection",
       "authorsHtml": "Minhong Dong, Liyuan Liu, Mengting Zhang, <strong>Sen Chen</strong>, Wenying He, Ze Wang, and Yude Bai",
       "venue": "ICPC 2025, CCF-B",
@@ -454,6 +481,7 @@
     },
     {
       "id": "paper-c51",
+      "doi": "10.1145/3713081.3731747",
       "title": "Large Language Model Supply Chain: Open Problems From the Security Perspective",
       "authorsHtml": "Qiang Hu, Xiaofei Xie, <strong>Sen Chen<sup>*</sup></strong>, Lili Quan, and Lei Ma",
       "venue": "ISSTA 2025, CCF-A, Companion",
@@ -470,6 +498,7 @@
     },
     {
       "id": "paper-c50",
+      "doi": "10.1145/3696630.3730572",
       "title": "Aligning Core Aspects: Improving Vulnerability Proof-of-Concepts via Cross-Source Insights",
       "authorsHtml": "Lingxiao Wang, Wenjing Dang, Mengyao Zhang, Yue Wang, Xianzong Wu, and <strong>Sen Chen<sup>*</sup></strong>",
       "venue": "FSE 2025, CCF-A, Companion",
@@ -485,10 +514,11 @@
     },
     {
       "id": "paper-c49",
+      "doi": "10.1109/APR66717.2025.00010",
       "title": "Towards Unveiling Vulnerability Remediation Tactics from OSS Community",
       "authorsHtml": "Lyuye Zhang, Jiahui Wu, Chengwei Liu, Kaixuan Li, <strong>Sen Chen</strong>, and Yang Liu",
       "venue": "APR 2025, CCF-A Workshop",
-      "details": "Ottawa, Ontario, Canada, The 6th International Workshop on Automated Program Repair, In conjunction with 47th International Conference on Software Engineering (ICSE 2025), Sun 27 April - Sat 3 May 2025, Pages: 35–39.",
+      "details": "Ottawa, Ontario, Canada, The 6th International Workshop on Automated Program Repair, In conjunction with 47th International Conference on Software Engineering (ICSE 2025), Pages: 35–39.",
       "acceptanceYear": 2025,
       "publicationYear": null,
       "href": "./pdf/C49-APR2025-Towards Unveiling Vulnerability Remediation Tactics from OSS Community.pdf",
@@ -500,6 +530,7 @@
     },
     {
       "id": "paper-c63",
+      "doi": "10.1007/978-3-032-00828-2_32",
       "title": "Evolaris: A Roadmap to Self-Evolving Software Intelligence Management",
       "authorsHtml": "Chengwei Liu, Wenbo Guo, Yuxin Zhang, Limin Wang, <strong>Sen Chen</strong>, Lei Bu, Yang Liu",
       "venue": "ICECCS 2025, CCF-C",
@@ -515,6 +546,7 @@
     },
     {
       "id": "paper-c48",
+      "doi": "10.1145/3660772",
       "title": "Static Application Security Testing (SAST) Tools for Smart Contracts: How Far Are We?",
       "authorsHtml": "Kaixuan Li, Yue Xue, <strong>Sen Chen<sup>*</sup></strong>, Han Liu, Kairan Sun, Ming Hu, Haijun Wang, Yang Liu, and Yixiang Chen",
       "venue": "FSE 2024, CCF-A",
@@ -529,6 +561,7 @@
     },
     {
       "id": "paper-j20",
+      "doi": "10.1109/TSE.2024.3488041",
       "title": "A Comprehensive Study on Static Application Security Testing (SAST) Tools for Android",
       "authorsHtml": "Jingyun Zhu, Kaixuan Li, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Junjie Wang, and Xiaofei Xie",
       "venue": "TSE 2024, CCF-A",
@@ -543,6 +576,7 @@
     },
     {
       "id": "paper-j19",
+      "doi": "10.1109/TSE.2024.3454960",
       "title": "Does the Vulnerability Threaten Our Projects? Automated Vulnerable API Detection for Third-Party Libraries",
       "authorsHtml": "Fangyuan Zhang, Lingling Fan, <strong>Sen Chen</strong>, Miaoying Cai, Sihan Xu, and Lida Zhao",
       "venue": "TSE 2024, CCF-A",
@@ -558,6 +592,7 @@
     },
     {
       "id": "paper-c47",
+      "doi": "10.1145/3650212.3680305",
       "title": "PatchFinder: A Two-Phase Approach to Security Patch Tracing for Disclosed Vulnerabilities in Open-Source Software",
       "authorsHtml": "Kaixuan Li, Jian Zhang, <strong>Sen Chen</strong>, Han Liu, Yang Liu, and Yixiang Chen",
       "venue": "ISSTA 2024, CCF-A",
@@ -573,6 +608,7 @@
     },
     {
       "id": "paper-c46",
+      "doi": "10.1145/3650212.3680366",
       "title": "Bugs in Pods: Understanding Bugs in Container Runtime Systems",
       "authorsHtml": "Jiongchi Yu, Xiaofei Xie, Cen Zhang, <strong>Sen Chen</strong>, Yuekang Li, and Wenbo Shen",
       "venue": "ISSTA 2024, CCF-A",
@@ -587,10 +623,11 @@
     },
     {
       "id": "paper-c45",
+      "doi": "10.1145/3652032.3657577",
       "title": "Unmasking the Lurking: Malicious Behavior Detection for IoT Malware with Multi-label Classification",
       "authorsHtml": "Ruitao Feng, Sen Li, <strong>Sen Chen</strong>, Mengmeng Ge, Xuewei Li, and Xiaohong Li",
       "venue": "LCTES 2024, CCF-B",
-      "details": "Copenhagen, Denmark, The 25th ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, and Tools for Embedded Systems; Mon 24 - Fri 28 June 2024, Pages: 95–106.",
+      "details": "Copenhagen, Denmark, The 25th ACM SIGPLAN/SIGBED International Conference on Languages, Compilers, and Tools for Embedded Systems; Pages: 95–106.",
       "acceptanceYear": 2024,
       "publicationYear": null,
       "href": "./pdf/C45-LCTES2024-Unmasking the Lurking Malicious Behavior Detection for IoT Malware with Multi-label Classification.pdf",
@@ -602,6 +639,7 @@
     },
     {
       "id": "paper-c44",
+      "doi": "10.1109/TrustCom63139.2024.00048",
       "title": "Behavior Speaks Louder: Rethinking Malware Analysis Beyond Family Classification",
       "authorsHtml": "Fei Zhang, Ruitao Feng, Xiaohong Li, and <strong>Sen Chen</strong>",
       "venue": "TrustCom 2024, CCF-C",
@@ -617,6 +655,7 @@
     },
     {
       "id": "paper-c43",
+      "doi": "10.1109/ASE56229.2023.00061",
       "title": "EndWatch: A Practical Method for Detecting Non-Termination in Real-World Software",
       "authorsHtml": "Yao Zhang, Xiaofei Xie, Yi Li, <strong>Sen Chen<sup>*</sup></strong>, Cen Zhang, and Xiaohong Li",
       "venue": "ASE 2023, CCF-A",
@@ -631,6 +670,7 @@
     },
     {
       "id": "paper-c42",
+      "doi": "10.1109/ASE56229.2023.00179",
       "title": "Scene-Driven Exploration and GUI Modeling for Android Apps",
       "authorsHtml": "Xiangyu Zhang, Lingling fan, <strong>Sen Chen</strong>, Yucheng Su, and Boyuan Li",
       "venue": "ASE 2023, CCF-A",
@@ -645,6 +685,7 @@
     },
     {
       "id": "paper-c41",
+      "doi": "10.1109/ASE56229.2023.00058",
       "title": "Mitigating Persistence of Open-Source Vulnerabilities in Maven Ecosystem",
       "authorsHtml": "Lyuye Zhang, Chengwei Liu, <strong>Sen Chen</strong>, Zhengzi Xu, Lingling Fan, Lida Zhao, Yiran Zhang and Yang Liu",
       "venue": "ASE 2023, CCF-A",
@@ -660,6 +701,7 @@
     },
     {
       "id": "paper-c40",
+      "doi": "10.1145/3611643.3616329",
       "title": "Automated and Context-Aware Repair of Color-Related Accessibility Issues for Android Apps",
       "authorsHtml": "Yuxin Zhang, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Chunyang Chen, Xiaohong Li",
       "venue": "FSE 2023, CCF-A",
@@ -674,6 +716,7 @@
     },
     {
       "id": "paper-c39",
+      "doi": "10.1145/3611643.3616299",
       "title": "Software Composition Analysis for Vulnerability Detection: An Empirical Study on Java Projects",
       "authorsHtml": "Lida Zhao, <strong>Sen Chen<sup>*</sup></strong>, Zhengzi Xu, Chengwei Liu, lyuye Zhang, Jiahui Wu, Jun Sun, and Yang Liu",
       "venue": "FSE 2023, CCF-A",
@@ -689,6 +732,7 @@
     },
     {
       "id": "paper-c38",
+      "doi": "10.1145/3611643.3616262",
       "title": "Comparison and Evaluation on Static Application Security Testing (SAST) Tools for Java",
       "authorsHtml": "Kaixuan Li, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan, Ruitao Feng, Han Liu, Chengwei Liu, Yang Liu, Yixiang Chen",
       "venue": "FSE 2023, CCF-A",
@@ -703,6 +747,7 @@
     },
     {
       "id": "paper-c37",
+      "doi": "10.1145/3597926.3598056",
       "title": "A Comprehensive Study on Quality Assurance Tools for Java",
       "authorsHtml": "Han Liu, <strong>Sen Chen<sup>#</sup></strong>, Ruitao Feng, Chengwei Liu, Kaixuan Li, Zhengzi Xu, Liming Nie, Yang Liu, and Yixiang Chen",
       "venue": "ISSTA 2023, CCF-A",
@@ -717,6 +762,7 @@
     },
     {
       "id": "paper-c36",
+      "doi": "10.1109/ICSE48619.2023.00212",
       "title": "Compatible Remediation on Vulnerabilities from Third-Party Libraries for Java Projects",
       "authorsHtml": "Lvye Zhang, Chengwei Liu, Zhengzi Xu, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Lida Zhao, Jiahui Wu, and Yang Liu",
       "venue": "ICSE 2023, CCF-A",
@@ -732,6 +778,7 @@
     },
     {
       "id": "paper-c35",
+      "doi": "10.1109/ICSE48619.2023.00033",
       "title": "Compatibility Issue Detection for Android Apps Based on Path-Sensitive Semantic Analysis",
       "authorsHtml": "Sen Yang, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan, Sihan Xu, Zhanwei Hui, and Song Huang",
       "venue": "ICSE 2023, CCF-A",
@@ -746,6 +793,7 @@
     },
     {
       "id": "paper-c34",
+      "doi": "10.1109/ICSE-Companion58688.2023.00037",
       "title": "A Web-Based Tool for Using Storyboard of Android Apps",
       "authorsHtml": "Yuxin Zhang, <strong>Sen Chen<sup>*</sup></strong>, and Lingling Fan",
       "venue": "ICSE 2023, CCF-A, Demo",
@@ -760,6 +808,7 @@
     },
     {
       "id": "paper-j18",
+      "doi": "10.1109/TDSC.2022.3220673",
       "title": "Towards Understanding and Mitigating Audio Adversarial Examples for Speaker Recognition",
       "authorsHtml": "Guangke Chen, Zhe Zhao, Fu Song, <strong>Sen Chen</strong>, Lingling Fan, Feng Wang, and Jiashui Wang",
       "venue": "TDSC 2022, CCF-A",
@@ -774,6 +823,7 @@
     },
     {
       "id": "paper-j17",
+      "doi": "10.1109/TDSC.2022.3213689",
       "title": "Multi-label Classification for Android Malware Based on Active Learning",
       "authorsHtml": "Qijing Qiao, Ruitao Feng, <strong>Sen Chen<sup>*</sup></strong>, Fei Zhang, and Xiaohong Li",
       "venue": "TDSC 2022, CCF-A",
@@ -789,6 +839,7 @@
     },
     {
       "id": "paper-j16",
+      "doi": "10.1109/TSE.2022.3159548",
       "title": "Automatically Distilling Storyboard with Rich Features for Android Apps",
       "authorsHtml": "<strong>Sen Chen</strong>, Lingling Fan, Chunyang Chen, and Yang Liu",
       "venue": "TSE 2022, CCF-A",
@@ -803,6 +854,7 @@
     },
     {
       "id": "paper-c33",
+      "doi": "10.1145/3551349.3559524",
       "title": "AUSERA: Automated Security Vulnerability Detection for Android Apps",
       "authorsHtml": "<strong>Sen Chen</strong>, Yuxin Zhang, Lingling Fan, Jiaming Li, and Yang Liu",
       "venue": "ASE 2022, CCF-A, Demo",
@@ -818,6 +870,7 @@
     },
     {
       "id": "paper-c32",
+      "doi": "10.1145/3551349.3556956",
       "title": "Has My Release Disobeyed Semantic Versioning? Static Detection Based On Semantic Differencing",
       "authorsHtml": "Lyuye Zhang, Chengwei Liu, Zhengzi Xu, <strong>Sen Chen</strong>, Lingling Fan, Bihuan Chen, and Yang Liu",
       "venue": "ASE 2022, CCF-A",
@@ -832,6 +885,7 @@
     },
     {
       "id": "paper-c31",
+      "doi": "10.1145/3551349.3560427",
       "title": "Towards Understanding the Faults of JavaScript-Based Deep Learning Systems",
       "authorsHtml": "Lili Quan, Qianyu Guo, Xiaofei Xie, <strong>Sen Chen<sup>*</sup></strong>, Xiaohong Li, and Yang Liu",
       "venue": "ASE 2022, CCF-A",
@@ -846,6 +900,7 @@
     },
     {
       "id": "paper-j15",
+      "doi": "10.1109/TDSC.2022.3189397",
       "title": "AS2T: Arbitrary Source-To-Target Adversarial Attack on Speaker Recognition Systems",
       "authorsHtml": "Guangke Chen, Zhen Zhao, Fu Song, <strong>Sen Chen</strong>, Lingling Fan, and Yang Liu",
       "venue": "TDSC 2022, CCF-A",
@@ -861,6 +916,7 @@
     },
     {
       "id": "paper-c30",
+      "doi": "10.1145/3540250.3549129",
       "title": "Large-Scale Analysis of Non-Termination Bugs in Real-World OSS Projects",
       "authorsHtml": "Xiuhan Shi, Xiaofei Xie, Yi Li, Yao Zhang, <strong>Sen Chen<sup>*</sup></strong>, and Xiaohong Li",
       "venue": "FSE 2022, CCF-A",
@@ -875,6 +931,7 @@
     },
     {
       "id": "paper-c29",
+      "doi": "10.1145/3510003.3510142",
       "title": "Demystifying the Vulnerability Propagation and Its Evolution via Dependency Trees in the NPM Ecosystem",
       "authorsHtml": "Chengwei Liu, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Bihuan Chen, Yang Liu, and Xin Peng",
       "venue": "ICSE 2022, CCF-A",
@@ -890,6 +947,7 @@
     },
     {
       "id": "paper-j14",
+      "doi": "10.1109/TSE.2022.3168373",
       "title": "Demystifying Performance Regressions in String Solvers",
       "authorsHtml": "Yao Zhang, Xiaofei Xie, Yi Li, Yun Lin, <strong>Sen Chen<sup>*</sup></strong>, Yang Liu, and Xiaohong Li",
       "venue": "TSE 2022, CCF-A",
@@ -904,6 +962,7 @@
     },
     {
       "id": "paper-j13",
+      "doi": "10.1007/s11432-021-3414-7",
       "title": "ArgusDroid: Detecting Android Malware Variants by Mining Permission-API Knowledge Graph",
       "authorsHtml": "Yude Bai, <strong>Sen Chen<sup>*</sup></strong>, Zhenchang Xing, and Xiaohong Li",
       "venue": "SCIS 2022, CCF-A",
@@ -918,6 +977,7 @@
     },
     {
       "id": "paper-c28",
+      "doi": "10.1109/COMPSAC54236.2022.00142",
       "title": "Can Deep Learning Models Learn the Vulnerable Patterns for Vulnerability Detection",
       "authorsHtml": "Guoqing Yan, <strong>Sen Chen<sup>*</sup></strong>, Yude Bai, and Xiaohong Li",
       "venue": "COMPSAC 2022, CCF-C",
@@ -934,6 +994,7 @@
     },
     {
       "id": "paper-c27",
+      "doi": "10.18293/SEKE2022-085",
       "title": "Adaptive Prior-Knowledge-Assisted Function Naming Based on Multi-level Information Explorer",
       "authorsHtml": "Lancong Liu, Shizhan Chen, <strong>Sen Chen</strong>, Guodong Fan, Zhiyong Feng and Hongyue Wu",
       "venue": "SEKE 2022, CCF-C",
@@ -948,6 +1009,7 @@
     },
     {
       "id": "paper-j12",
+      "doi": "10.1109/TSE.2021.3108162",
       "title": "Accessible or Not? An Empirical Investigation of Android App Accessibility",
       "authorsHtml": "<strong>Sen Chen</strong>, Chunyang Chen, Lingling Fan, Mingming Fan, Xian Zhan, and Yang Liu",
       "venue": "TSE 2021, CCF-A",
@@ -962,6 +1024,7 @@
     },
     {
       "id": "paper-j11",
+      "doi": "10.1145/3498537",
       "title": "Detecting and Augmenting Missing Key Aspects in Vulnerability Descriptions",
       "authorsHtml": "Hao Guo, <strong>Sen Chen<sup>*</sup></strong>, Zhenchang Xing, Xiaohong Li, Yude Bai, and Jiamou Sun",
       "venue": "TOSEM 2021, CCF-A",
@@ -977,6 +1040,7 @@
     },
     {
       "id": "paper-j10",
+      "doi": "10.1109/TSE.2021.3114381",
       "title": "Research on Third-Party Libraries in Android Apps: A Taxonomy and Systematic Literature Review",
       "authorsHtml": "Xian Zhan, Tianming Liu, Lingling Fan, Li Li, <strong>Sen Chen</strong>, Yang Liu, and Xiapu Luo",
       "venue": "TSE 2021, CCF-A",
@@ -991,6 +1055,7 @@
     },
     {
       "id": "paper-c26",
+      "doi": "10.1109/SP40001.2021.00004",
       "title": "Who is Real Bob? Adversarial Attacks on Speaker Recognition Systems",
       "authorsHtml": "Guangke Chen, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan, Xiaoning Du, Zhe Zhao, Fu Song, and Yang Liu",
       "venue": "IEEE S&P 2021, CCF-A",
@@ -1005,6 +1070,7 @@
     },
     {
       "id": "paper-c25",
+      "doi": "10.1109/ICSE43902.2021.00150",
       "title": "ATVHunter: Reliable Version Detection of Third-Party Libraries for Vulnerability Identification in Android Applications",
       "authorsHtml": "Xian Zhan, Lingling Fan, <strong>Sen Chen</strong>, Feng Wu, Tianming Liu, Xiapu Luo, and Yang Liu",
       "venue": "ICSE 2021, CCF-A",
@@ -1020,6 +1086,7 @@
     },
     {
       "id": "paper-j9",
+      "doi": "10.1002/int.22510",
       "title": "Advanced Evasion Attacks and Mitigations on Practical ML-Based Phishing Website Classifiers",
       "authorsHtml": "Fu Song, Yusi Lei, <strong>Sen Chen</strong>, Lingling Fan, and Yang Liu",
       "venue": "IJIS 2021, SCI-Q1",
@@ -1034,6 +1101,7 @@
     },
     {
       "id": "paper-c24",
+      "doi": "10.1109/ISSRE52982.2021.00065",
       "title": "Peeking into the Gray Area of Mobile World: An Empirical Study of Unlabeled Android Apps",
       "authorsHtml": "<strong>Sen Chen</strong>, Lingling Fan, Cuiyun Gao, Fu Song, and Yang Liu",
       "venue": "ISSRE 2021, CCF-B",
@@ -1048,10 +1116,11 @@
     },
     {
       "id": "paper-j8",
+      "doi": "10.1007/s11704-021-1126-x",
       "title": "\"VenomAttack: Automated and Adaptive Activity Hijacking in Android\"",
       "authorsHtml": "Pu Sun, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan, Penfei Gao, Fu Song, and Min Yang",
       "venue": "FCS, CCF-B",
-      "details": "The Frontiers of Computer Science (Accepted on 19 Aug, 2021, Published on 2023, 17(1): 171801); Pages 171801, https://doi.org/10.1007/s11704-021-1126-x.",
+      "details": "The Frontiers of Computer Science (Accepted on 19 Aug, 2021, Published on 2023, 17(1): 171801); Pages 171801.",
       "acceptanceYear": 2021,
       "publicationYear": 2023,
       "href": "./pdf/J8-FCS2021-VenomAttack Automated and Adaptive Activity Hijacking in Android.pdf",
@@ -1062,6 +1131,7 @@
     },
     {
       "id": "paper-j7",
+      "doi": "10.1007/s11432-020-3317-2",
       "title": "Towards Characterizing Bug Fixes through Dependency-Level Changes",
       "authorsHtml": "Di Cui, Lingling Fan, <strong>Sen Chen</strong>, Yuanfang Cai, Qinghua Zheng, Yang Liu, and Ting Liu",
       "venue": "SCIS 2021, CCF-A",
@@ -1077,6 +1147,7 @@
     },
     {
       "id": "paper-c23",
+      "doi": "10.1109/APSEC53868.2021.00028",
       "title": "IconChecker: Anomaly Detection of Icon-Behaviors for Android Apps",
       "authorsHtml": "Yuxuan Li, Ruitao Feng, <strong>Sen Chen<sup>*</sup></strong>, Qianyu Guo, Lingling Fan, and Xiaohong Li",
       "venue": "APSEC 2021, CCF-C",
@@ -1091,6 +1162,7 @@
     },
     {
       "id": "paper-c22",
+      "doi": "10.1109/COMPSAC51774.2021.00116",
       "title": "Predicting Entity Relations across Different Security Databases by Using Graph Attention Network",
       "authorsHtml": "Liu Yuan, Yude Bai, Zhenchang Xing, <strong>Sen Chen<sup>*</sup></strong>, Xiaohong Li, and Zhidong Deng",
       "venue": "COMPSAC 2021, CCF-C",
@@ -1105,6 +1177,7 @@
     },
     {
       "id": "paper-c21",
+      "doi": "10.1109/COMPSAC51774.2021.00138",
       "title": "Key Aspects Augmentation of Vulnerability Description based on Multiple Security Databases",
       "authorsHtml": "Hao Guo, Zhenchang Xing, <strong>Sen Chen<sup>*</sup></strong>, Xiaohong Li, Yude Bai, and Hu Zhang",
       "venue": "COMPSAC 2021, CCF-C",
@@ -1120,6 +1193,7 @@
     },
     {
       "id": "paper-c20",
+      "doi": "10.1109/TASE52547.2021.00030",
       "title": "Inferring Loop Invariants for Multi-Path Loops",
       "authorsHtml": "Yingwen Lin, Yao Zhang, <strong>Sen Chen<sup>*</sup></strong>, Fu Song, Xiaofei Xie, Xiaohong Li, and Lintan Sun",
       "venue": "TASE 2021, CCF-C",
@@ -1134,10 +1208,11 @@
     },
     {
       "id": "paper-c19",
+      "doi": "10.1145/3377811.3380417",
       "title": "An Empirical Assessment of Security Risks of Global Android Banking Apps",
       "authorsHtml": "<strong>Sen Chen</strong>, Lingling Fan, Guozhu Meng, Ting Su, Minhui Xue, Yinxing Xue, Yang Liu, and Lihua Xu",
       "venue": "ICSE 2020, CCF-A",
-      "details": "The 42nd International Conference on Software Engineering, Seoul, South Korea, 27 June-19 July, 2020; Pages 1310–1322.",
+      "details": "The 42nd International Conference on Software Engineering, Virtual conference; Pages 1310–1322.",
       "acceptanceYear": 2020,
       "publicationYear": null,
       "href": "./pdf/C19-ICSE2020-An Empirical Assessment of Security Risks of Global Android Banking Apps.pdf",
@@ -1148,6 +1223,7 @@
     },
     {
       "id": "paper-j6",
+      "doi": "10.1109/TSE.2020.3038681",
       "title": "ATOM: Commit Message Generation Based on Abstract Syntax Tree and Hybrid Ranking",
       "authorsHtml": "Shangqing Liu, Cuiyun Gao, <strong>Sen Chen</strong>, Lun Yiu Nie, and Yang Liu",
       "venue": "TSE 2020, CCF-A",
@@ -1162,6 +1238,7 @@
     },
     {
       "id": "paper-j5",
+      "doi": "10.1109/TIFS.2020.3025436",
       "title": "A Performance-Sensitive Malware Detection System Using Deep Learning on Mobile Devices",
       "authorsHtml": "Ruitao Feng, <strong>Sen Chen<sup>*</sup></strong>, Xiaofei Xie, Guozhu Meng, Shang-Wei Lin, and Yang Liu",
       "venue": "TIFS 2020, CCF-A",
@@ -1178,6 +1255,7 @@
     },
     {
       "id": "paper-j4",
+      "doi": "10.1145/3423096",
       "title": "Why an Android App is Classified as Malware? Towards Malware Classification Interpretation",
       "authorsHtml": "Bozhi Wu, <strong>Sen Chen<sup>*</sup></strong>, Cuiyun Gao, Lingling Fan, Yang Liu, Weiping Wen, and Michael R. Lyu",
       "venue": "TOSEM 2020, CCF-A",
@@ -1206,6 +1284,7 @@
     },
     {
       "id": "paper-j3",
+      "doi": "10.1109/TSE.2020.3013438",
       "title": "Why My App Crashes? Understanding and Benchmarking Framework-specific Exceptions of Android Apps",
       "authorsHtml": "Ting Su, Lingling Fan, <strong>Sen Chen</strong>, Yang Liu, Lihua Xu, Geguang Pu, and Zhendong Su",
       "venue": "TSE 2020, CCF-A",
@@ -1220,10 +1299,11 @@
     },
     {
       "id": "paper-c17",
+      "doi": "10.1145/3324884.3416582",
       "title": "Automated Third-party Library Detection for Android Applications: Are We There Yet?",
       "authorsHtml": "Xian Zhan, Lingling Fan, Tianming Liu, <strong>Sen Chen</strong>, Li Li, Haoyu Wang, Yifei Xu, Xiapu Luo, and Yang Liu",
       "venue": "ASE 2020, CCF-A",
-      "details": "The 35th IEEE/ACM International Conference on Automated Software Engineering, Melbourne, Australia, 21 September-25 September 2020; Pages: 919-930.",
+      "details": "The 35th IEEE/ACM International Conference on Automated Software Engineering, Virtual conference; Pages: 919-930.",
       "acceptanceYear": 2020,
       "publicationYear": null,
       "href": "./pdf/C17-ASE2020-Automated Third-Party Library Detection for Android Applications Are We There Yet.pdf",
@@ -1235,6 +1315,7 @@
     },
     {
       "id": "paper-c16",
+      "doi": "10.1109/ISSRE5003.2020.00032",
       "title": "An Empirical Evaluation of GDPR Compliance Violations in Android mHealth Apps",
       "authorsHtml": "Ming Fan, Le Yu, <strong>Sen Chen</strong>, Hao Zhou, Xiapu Luo, Shuyue Li, Yang Liu, Jun Liu, and Ting Liu",
       "venue": "ISSRE 2020, CCF-B",
@@ -1249,6 +1330,7 @@
     },
     {
       "id": "paper-c15",
+      "doi": "10.1109/ICECCS51672.2020.00015",
       "title": "SeqMobile: An Efficient Sequence-Based Malware Detection System Using RNN on Mobile Devices",
       "authorsHtml": "Ruitao Feng, Jing Qiang Lim, <strong>Sen Chen</strong>, Shang-Wei Lin, and Yang Liu",
       "venue": "ICECCS 2020, CCF-C",
@@ -1264,6 +1346,7 @@
     },
     {
       "id": "paper-c14",
+      "doi": "10.1109/saner48275.2020.9054794",
       "title": "CORE: Automating Review Recommendation for Code Changes",
       "authorsHtml": "Jing Kai Siow, Cuiyun Gao, Lingling Fan, <strong>Sen Chen</strong>, and Yang Liu",
       "venue": "SANER 2020, CCF-B",
@@ -1278,6 +1361,7 @@
     },
     {
       "id": "paper-j2",
+      "doi": "10.1109/TDSC.2019.2956035",
       "title": "GUI-Squatting Attack: Automated Generation of Android Phishing Apps",
       "authorsHtml": "<strong>Sen Chen</strong>, Lingling Fan, Chunyang Chen, Minhui Xue, Yang Liu, and Lihua Xu",
       "venue": "TDSC 2019, CCF-A",
@@ -1292,6 +1376,7 @@
     },
     {
       "id": "paper-c13",
+      "doi": "10.1109/ICSE.2019.00070",
       "title": "StoryDroid: Automated Generation of Storyboard for Android Apps",
       "authorsHtml": "<strong>Sen Chen</strong>, Lingling Fan, Chunyang Chen, Ting Su, Wenhe Li, Yang Liu, and Lihua Xu",
       "venue": "ICSE 2019, CCF-A",
@@ -1306,6 +1391,7 @@
     },
     {
       "id": "paper-c12",
+      "doi": "10.1109/ICSE-SEIP.2019.00028",
       "title": "A Large-Scale Empirical Study on Industrial Fake Apps",
       "authorsHtml": "Chongbin Tang, <strong>Sen Chen</strong><sup>#</sup>, Lingling Fan, Lihua Xu, Yang Liu, Zhushou Tang and Liang Dou",
       "venue": "ICSE 2019, CCF-A, SEIP",
@@ -1320,6 +1406,7 @@
     },
     {
       "id": "paper-c11",
+      "doi": "10.1109/ASE.2019.00080",
       "title": "An Empirical Study towards Characterizing Deep Learning Development and Deployment across Different Frameworks and Platforms",
       "authorsHtml": "Qianyu Guo, <strong>Sen Chen</strong><sup>*</sup>, Xiaofei Xie, Lei Ma, Qiang Hu, Hongtao Liu, Yang Liu, Jianjun Zhao, and Xiaohong Li",
       "venue": "ASE 2019, CCF-A",
@@ -1334,10 +1421,11 @@
     },
     {
       "id": "paper-c10",
+      "doi": "10.1109/ICECCS.2019.00014",
       "title": "MobiDroid: A Performance-Sensitive Malware Detection System on Mobile Platform",
       "authorsHtml": "Ruitao Feng, <strong>Sen Chen</strong><sup>*</sup>, Xiaofei Xie, Lei Ma, Guozhu Meng, Yang Liu, and Shangwei-Lin",
       "venue": "ICECCS 2019, CCF-C",
-      "details": "The 24th International Conference on Engineering of Complex Computer Systems, Hong Kong, China, 10 November-13 November, 2019; Pages: 61-70.",
+      "details": "The 24th International Conference on Engineering of Complex Computer Systems, Nansha, Guangzhou, China; Pages: 61-70.",
       "acceptanceYear": 2019,
       "publicationYear": null,
       "href": "./pdf/C10-ICECCS2019-MobiDroid A Performance-Sensitive Malware Detection System on Mobile Platform.pdf",
@@ -1349,10 +1437,11 @@
     },
     {
       "id": "paper-c9",
+      "doi": "10.1109/AI4Mobile.2019.8672718",
       "title": "Automated Cross-Platform GUI Code Generation for Mobile Apps",
       "authorsHtml": "<strong>Sen Chen</strong>, Lingling Fan, Ting Su, Lei Ma, Yang Liu and Lihua Xu",
       "venue": "SANER 2019, CCF-B Workshop",
-      "details": "The 26th IEEE International Conference on Software Analysis, Evolution, and Reengineering, AI4Mobile, Hangzhou, China, 24 February-27 February, 2019; Pages: 13-16.",
+      "details": "The 26th IEEE International Conference on Software Analysis, Evolution, and Reengineering, AI4Mobile workshop, Hangzhou, China; Pages: 13-16.",
       "acceptanceYear": 2019,
       "publicationYear": null,
       "href": "./pdf/C9-AI4Mobile2019-Automated Cross-Platform GUI Code Generation for Mobile Apps.pdf",
@@ -1363,10 +1452,11 @@
     },
     {
       "id": "paper-c8",
+      "doi": "10.1109/AI4Mobile.2019.8672691",
       "title": "How Can We Craft Large-Scale Mobile Malware? An Automated Poisoning Attack",
       "authorsHtml": "<strong>Sen Chen</strong>, Minhui Xue, Lingling Fan, Lei Ma, Yang Liu and Lihua Xu",
       "venue": "SANER 2019, CCF-B Workshop",
-      "details": "The 26th IEEE International Conference on Software Analysis, Evolution, and Reengineering, AI4Mobile, Hangzhou, China, 24 February-27 February, 2019; Pages: 21-24.",
+      "details": "The 26th IEEE International Conference on Software Analysis, Evolution, and Reengineering, AI4Mobile workshop, Hangzhou, China; Pages: 21-24.",
       "acceptanceYear": 2019,
       "publicationYear": null,
       "href": "./pdf/C8-AI4Mobile2019-How Can We Craft Large-Scale Android Malware An Automated Poisoning Attack.pdf",
@@ -1377,6 +1467,7 @@
     },
     {
       "id": "paper-c7",
+      "doi": "10.1145/3236024.3275523",
       "title": "Are Mobile Banking Apps Secure? What Can be Improved?",
       "authorsHtml": "<strong>Sen Chen</strong>, Ting Su, Lingling Fan, Guozhu Meng, Minhui Xue, Yang Liu, and Lihua Xu",
       "venue": "ESEC/FSE 2018, CCF-A",
@@ -1391,6 +1482,7 @@
     },
     {
       "id": "paper-c6",
+      "doi": "10.1145/3238147.3238170",
       "title": "Efficiently Manifesting Asynchronous Programming Errors in Android Apps",
       "authorsHtml": "Lingling Fan, Ting Su, <strong>Sen Chen</strong>, Guozhu Meng, Yang Liu, Lihua Xu and Geguang Pu",
       "venue": "ASE 2018, CCF-A",
@@ -1405,6 +1497,7 @@
     },
     {
       "id": "paper-c5",
+      "doi": "10.1145/3180155.3180222",
       "title": "Large-Scale Analysis of Framework-Specific Exceptions in Android Apps",
       "authorsHtml": "Lingling Fan, Ting Su, <strong>Sen Chen</strong>, Guozhu Meng, Yang Liu, Lihua Xu, Geguang Pu, and Zhendong Su",
       "venue": "ICSE 2018, CCF-A",
@@ -1419,6 +1512,7 @@
     },
     {
       "id": "paper-j1",
+      "doi": "10.1016/j.cose.2017.11.007",
       "title": "Automated Poisoning Attacks and Defenses in Malware Detection System: An Adversarial Machine Learning Approach",
       "authorsHtml": "<strong>Sen Chen</strong>, Minhui Xue, Lingling Fan, Shuang Hao, Lihua Xu, Haojin Zhu, and Bo Li",
       "venue": "Computers & Security 2017, CCF-B",
@@ -1434,6 +1528,7 @@
     },
     {
       "id": "paper-c4",
+      "doi": "10.1109/APSEC.2016.022",
       "title": "Model-Based Continuous Verification",
       "authorsHtml": "Lingling Fan, <strong>Sen Chen</strong>, Lihua Xu, Zongyuan Yang, and Huibiao Zhu",
       "venue": "APSEC 2016, CCF-C",
@@ -1448,6 +1543,7 @@
     },
     {
       "id": "paper-c3",
+      "doi": "10.1145/2976749.2989055",
       "title": "Accuracy vs. Time Cost: Detecting Android Malware through Pareto Ensemble Pruning",
       "authorsHtml": "Lingling Fan, Minhui Xue, <strong>Sen Chen</strong>, Lihua Xu, and Haojin Zhu",
       "venue": "CCS 2016, CCF-A Poster",
@@ -1462,6 +1558,7 @@
     },
     {
       "id": "paper-c2",
+      "doi": "10.1145/2973750.2985246",
       "title": "Towards Adversarial Detection of Mobile Malware",
       "authorsHtml": "<strong>Sen Chen</strong>, Minhui Xue, and Lihua Xu",
       "venue": "MobiCom 2016, CCF-A Poster",
@@ -1477,6 +1574,7 @@
     },
     {
       "id": "paper-c1",
+      "doi": "10.1145/2897845.2897860",
       "title": "StormDroid: A Streaminglized Machine Learning-Based System for Detecting Android Malware",
       "authorsHtml": "<strong>Sen Chen</strong>, Minhui Xue, Zhushou Tang, Lihua Xu, and Haojin Zhu",
       "venue": "ASIACCS 2016, CCF-C",

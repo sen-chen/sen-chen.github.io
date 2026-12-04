@@ -4,6 +4,7 @@ const path = require('path');
 const root = path.join(__dirname, '..');
 const { papers, selected } = JSON.parse(fs.readFileSync(path.join(root, 'data/publications.json'), 'utf8'));
 const funding = JSON.parse(fs.readFileSync(path.join(root, 'data/funding.json'), 'utf8'));
+const conferences = JSON.parse(fs.readFileSync(path.join(root, 'data/conference-dates.json'), 'utf8'));
 const escape = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const link = (href, text, cls = '') => `<a${cls ? ` class="${cls}"` : ''} href="${escape(href)}" target="_blank" rel="noopener">${escape(text)}</a>`;
 const seen = new Set();
@@ -11,6 +12,7 @@ for (const paper of papers) {
   if (!paper.id || seen.has(paper.id)) throw new Error(`Duplicate or missing ID: ${paper.id}`);
   seen.add(paper.id);
   if (!paper.title || !paper.authorsHtml || !paper.venue) throw new Error(`Incomplete paper: ${paper.id}`);
+  if (paper.doi && !/^10\.\d{4,9}\/\S+$/.test(paper.doi)) throw new Error(`Invalid DOI: ${paper.id}`);
   for (const field of ['acceptanceYear', 'publicationYear']) {
     if (paper[field] !== null && (!Number.isInteger(paper[field]) || paper[field] < 1900)) throw new Error(`Invalid ${field}: ${paper.id}`);
   }
@@ -34,6 +36,22 @@ function fundingDetails(paper) {
   }
   return `<details class="paper-funding"><summary>Funding</summary><div class="paper-funding-content">${content}</div></details>`;
 }
+const conferenceByPaper = new Map();
+for (const [start, end, source, paperIds] of conferences) {
+  for (const suffix of paperIds) {
+    const id = `paper-${suffix}`;
+    if (!seen.has(id) || conferenceByPaper.has(id)) throw new Error(`Invalid conference date entry: ${id}`);
+    conferenceByPaper.set(id, { start, end, source });
+  }
+}
+function conferenceDate(paper) {
+  const event = conferenceByPaper.get(paper.id);
+  if (!event) return '';
+  const { start, end, source } = event;
+  const date = `<time datetime="${escape(start)}">${escape(start)}</time>`;
+  const range = end ? `${date} – <time datetime="${escape(end)}">${escape(end)}</time>` : date;
+  return ` <span class="paper-conference-date">· Conference dates ${range}${source ? ` · ${link(source, 'Schedule ↗')}` : ''}</span>`;
+}
 function article(paper) {
   const year = paper.publicationYear || paper.acceptanceYear;
   const years = paper.acceptanceYear === null ? '' : ` data-acceptyear="${paper.acceptanceYear}" data-pubyear="${year}"`;
@@ -45,7 +63,8 @@ function article(paper) {
     <div class="paper-links">${paper.href ? link(paper.href, downloadLabel) : '<span class="pdf-pending">PDF forthcoming</span>'}</div>
   </div>
   <p class="paper-authors">${paper.authorsHtml}</p>
-  <p class="paper-venue">${escape(paper.venue)}</p>
+  <p class="paper-venue">${escape(paper.venue)}${conferenceDate(paper)}</p>
+  ${paper.doi ? `<p class="paper-details">${paper.doi.startsWith('10.48550/') ? 'arXiv DOI' : 'DOI'} ${link('https://doi.org/' + paper.doi, paper.doi)}</p>` : ''}
   ${paper.details ? `<p class="paper-details">${escape(paper.details)}</p>` : ''}
   ${paper.versionNote ? `<p class="paper-details paper-version">${escape(paper.versionNote)}</p>` : ''}
   ${fundingDetails(paper)}
