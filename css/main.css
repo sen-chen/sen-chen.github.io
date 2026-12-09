@@ -122,6 +122,12 @@ body.sc.sc-en{
         font-size: 1.125rem;   /* About 22px at the desktop root size */
 }
 
+body.sc.sc-home.sc-en main,
+body.sc.sc-pubs.sc-en main{
+        --sc-reading-size: 1.2rem;
+        font-size: var(--sc-reading-size);
+}
+
 body.sc.sc-en.sc-home p:not(.small){
         font-size: var(--sc-reading-size);
         line-height: 1.65;
@@ -525,7 +531,7 @@ body.sc.sc-pubs .paper-authors,
 body.sc.sc-pubs .paper-venue,
 body.sc.sc-pubs .paper-details{
         margin: .25rem 0;
-        font-size: .95rem;
+        font-size: calc(var(--sc-reading-size) * .9);
         line-height: 1.55;
 }
 
@@ -534,7 +540,7 @@ body.sc.sc-pubs .paper-venue{
 }
 
 body.sc.sc-pubs .paper-details{
-        font-size: .85rem;
+        font-size: calc(var(--sc-reading-size) * .82);
         color: var(--sc-muted);
 }
 
@@ -580,7 +586,7 @@ body.sc.sc-pubs .h1{
 }
 
 body.sc.sc-pubs p{
-        font-size: 1.12rem;
+        font-size: var(--sc-reading-size);
         line-height: 1.82;
 }
 
@@ -920,6 +926,10 @@ body.sc .empty-state{ padding: 2rem 0; }
         }
         body.sc{
                 --sc-reading-size: 1.08rem;
+        }
+        body.sc.sc-home.sc-en main,
+        body.sc.sc-pubs.sc-en main{
+                --sc-reading-size: 1.14rem;
         }
         body.sc .main{
                 width: calc(100% - 0.75rem);
