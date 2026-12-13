@@ -195,6 +195,10 @@ body.sc .main{
         margin-bottom: 1.25rem;
 }
 
+body.sc.sc-pubs .main{
+        width: min(var(--sc-max), calc(100% - 2rem));
+}
+
 body.sc hr{
         width: 100%;
         border: 0;
@@ -537,7 +541,7 @@ body.sc.sc-pubs .paper-authors,
 body.sc.sc-pubs .paper-venue,
 body.sc.sc-pubs .paper-details{
         margin: .25rem 0;
-        font-size: calc(var(--sc-reading-size) * .9);
+        font-size: calc(var(--sc-reading-size) * .96);
         line-height: 1.55;
 }
 
@@ -546,13 +550,13 @@ body.sc.sc-pubs .paper-venue{
 }
 
 body.sc.sc-pubs .paper-details{
-        font-size: calc(var(--sc-reading-size) * .82);
+        font-size: calc(var(--sc-reading-size) * .9);
         color: var(--sc-muted);
 }
 
 body.sc.sc-pubs .paper-links{
         margin-top: 0;
-        font-size: .85rem;
+        font-size: .95rem;
         white-space: nowrap;
 }
 
@@ -599,7 +603,7 @@ body.sc.sc-pubs p{
 body.sc.sc-pubs .legend{
         margin-top: .5rem;
         color: var(--sc-muted);
-        font-size: 1rem;
+        font-size: 1.05rem;
 }
 
 body.sc.sc-pubs .toc{
@@ -616,7 +620,7 @@ body.sc.sc-pubs .toc a{
         border: 1px solid var(--sc-border);
         background: #fff;
         text-decoration: none;
-        font-size: .97rem;
+        font-size: 1.02rem;
         color: var(--sc-muted);
 }
 
@@ -794,6 +798,10 @@ body.sc.sc-home #about .grid2{
 }
 body.sc.sc-home #about .card{
         padding: .5rem 0;
+}
+body.sc.sc-en #about p.prose{
+        text-align: justify;
+        text-justify: inter-word;
 }
 body.sc.sc-home #about .research-summary{
         border-top: 1px solid var(--sc-border);
@@ -978,3 +986,99 @@ body.sc .empty-state{ padding: 2rem 0; }
         }
 }
 
+body.sc.sc-pubs .private-stats{
+	margin: 1rem 0;
+}
+body.sc.sc-pubs #private-stats-section[hidden]{
+	display: none;
+}
+body.sc.sc-pubs .publication-secret-trigger{
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	line-height: inherit;
+	cursor: pointer;
+}
+body.sc.sc-pubs .publication-secret-trigger:focus-visible{
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+body.sc.sc-pubs .private-stats > button,
+body.sc.sc-pubs #private-stats-lock{
+	padding: 0.4rem 0.75rem;
+	border: 1px solid currentColor;
+	border-radius: 0.25rem;
+	background: transparent;
+	color: inherit;
+	cursor: pointer;
+}
+body.sc.sc-pubs #private-stats-panel{
+	max-width: 34rem;
+	margin-top: 0.75rem;
+	padding: 1rem 1.25rem;
+	border: 1px solid #c9c4bb;
+	border-radius: 0.35rem;
+	background: rgba(255,255,255,0.65);
+}
+body.sc.sc-pubs #private-stats-panel[hidden],
+body.sc.sc-pubs .private-stats button[hidden]{
+	display: none;
+}
+body.sc.sc-pubs #private-stats-panel h2{
+	margin-top: 0;
+}
+body.sc.sc-pubs #private-stats-panel ul{
+	padding-left: 1.25rem;
+}
+body.sc.sc-home #project-dashboard{
+	margin-top: 1rem;
+}
+body.sc.sc-home #project-dashboard > button,
+body.sc.sc-home #project-dashboard-lock{
+	padding: 0.45rem 0.8rem;
+	border: 1px solid currentColor;
+	border-radius: 0.25rem;
+	background: transparent;
+	color: inherit;
+	cursor: pointer;
+}
+body.sc.sc-home #project-dashboard[hidden]{
+	display: none;
+}
+body.sc.sc-home .project-secret-trigger{
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	line-height: inherit;
+	cursor: pointer;
+}
+body.sc.sc-home .project-secret-trigger:focus-visible{
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+body.sc.sc-home #project-dashboard-panel[hidden],
+body.sc.sc-home #project-dashboard button[hidden]{
+	display: none;
+}
+body.sc.sc-home #project-dashboard-panel{
+	margin-top: 1rem;
+	padding: 1rem 1.25rem;
+	border: 1px solid #c9c4bb;
+	border-radius: 0.35rem;
+	background: rgba(255,255,255,0.65);
+}
+body.sc.sc-home .project-card{
+	margin: 1rem 0;
+	padding: 0.75rem 1rem;
+	border-left: 3px solid #8a6d45;
+	background: rgba(255,255,255,0.5);
+}
+body.sc.sc-home .project-card h3{
+	margin-top: 0;
+}

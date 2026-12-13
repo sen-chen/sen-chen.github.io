@@ -31,11 +31,25 @@
 				</div>
 			</div>
 			<div class="legend">
-				Notation: <strong>*</strong> corresponding author, <strong>#</strong> co-first author (as marked in author list).
+				<button type="button" class="publication-secret-trigger" id="private-stats-unlock">Notation</button>: <strong>*</strong> corresponding author, <strong>#</strong> co-first author (as marked in author list).
 			</div>
+			<section class="private-stats" id="private-stats-section" aria-labelledby="private-stats-heading" hidden>
+				<div id="private-stats-panel" hidden>
+					<h2 id="private-stats-heading">Publication statistics</h2>
+					<p>CCF-A / SCI-Q1 research papers with Sen Chen as:</p>
+					<ul>
+						<li>Solo first author: <strong id="stats-solo-first">0</strong></li>
+						<li>Co-first author: <strong id="stats-co-first">0</strong></li>
+						<li>Solo corresponding author: <strong id="stats-solo-corresponding">0</strong></li>
+						<li>Co-corresponding author: <strong id="stats-co-corresponding">0</strong></li>
+					</ul>
+					<p id="private-stats-note" class="small">Counts update from publication author and venue markup on this page.</p>
+					<button type="button" id="private-stats-lock">Hide statistics</button>
+				</div>
+			</section>
 			<div class="toc" aria-label="Year index">
 <!-- BEGIN YEAR INDEX -->
-<a href="#preprints">Preprints</a>
+<!-- <a href="#preprints">Preprints</a> -->
 <a href="#y2026">2026</a>
 <a href="#y2025">2025</a>
 <a href="#y2024">2024</a>
@@ -63,13 +77,10 @@
 		</div>
 		<nav class="nav" aria-label="Primary">
 			<a href="./index.html">Home</a>
-			<a href="https://nksseclab.github.io/security-data/" target="_blank" rel="noopener">Vulnerability Data Factory</a>
-			<a href="./index-ch.html" hreflang="zh-CN">Chinese Homepage</a>
-			<a href="https://nksseclab.github.io" target="_blank" rel="noreferrer">NKSSecLab</a>
 		</nav>
 		<main class="container" id="papers-container">
 <!-- BEGIN PUBLICATIONS -->
-<section id="preprints" aria-labelledby="preprints-heading"><h2 class="year" id="preprints-heading">Preprints</h2>
+<!-- <section id="preprints" aria-labelledby="preprints-heading"><h2 class="year" id="preprints-heading">Preprints</h2>
 <article class="paper" id="paper-web-poc-preprint" data-topics="supply-chain analysis ai">
 
   <div class="paper-heading">
@@ -77,7 +88,7 @@
     <div class="paper-links"><a href="https://arxiv.org/abs/2510.10148" target="_blank" rel="noopener">arXiv ↗</a></div>
   </div>
   <p class="paper-authors">Mengyao Zhao, Kaixuan Li, Lyuye Zhang, Wenjing Dang, Chenggong Ding, <strong>Sen Chen*</strong>, and Zheli Liu</p>
-  <p class="paper-venue">Preprint</p>
+  <p class="paper-venue">Preprint, 2025</p>
   <p class="paper-details">arXiv DOI <a href="https://doi.org/10.48550/arXiv.2510.10148" target="_blank" rel="noopener">10.48550/arXiv.2510.10148</a></p>
 
 
@@ -109,7 +120,7 @@
 
   <details class="paper-funding"><summary>Funding</summary><div class="paper-funding-content"><p>Funding has not been checked. No local PDF was available.</p></div></details>
 </article>
-</section>
+</section> -->
 <h2 class="year" id="y2026">2026</h2>
 <article class="paper" id="paper-llm-app-supply-chain" data-acceptyear="2026" data-pubyear="2026" data-topics="supply-chain ai">
 
@@ -118,7 +129,7 @@
     <div class="paper-links"><span class="pdf-pending">PDF forthcoming</span></div>
   </div>
   <p class="paper-authors">Yujie Ma, Lili Quan, Xiaofei Xie, Qiang Hu, Jiongchi Yu, Yao Zhang, Hao Liu, <strong>Sen Chen</strong>, and Yves Le Traon</p>
-  <p class="paper-venue">TSE 2026, CCF-A</p>
+  <p class="paper-venue">TSE 2026, CCF-A Research Paper</p>
 
   <p class="paper-details">Accepted for publication in IEEE Transactions on Software Engineering.</p>
 
@@ -131,7 +142,7 @@
     <div class="paper-links"><span class="pdf-pending">PDF forthcoming</span></div>
   </div>
   <p class="paper-authors">Yicheng Guo, Sen Zhang, <strong>Sen Chen</strong>, Likun Liu, Zhichao Hu, Mengmeng Ge, and Xiangzhan Yu</p>
-  <p class="paper-venue">TSE 2026, CCF-A</p>
+  <p class="paper-venue">TSE 2026, CCF-A Research Paper</p>
 
   <p class="paper-details">Accepted for publication in IEEE Transactions on Software Engineering.</p>
 
@@ -144,7 +155,7 @@
     <div class="paper-links"><a href="./pdf/J24-TIFS2026-Synchronizing Key Aspects Enhancing Vulnerability PoC Reports from Multiple Sources.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Wenjing Dang<sup>#</sup>, Lyuye Zhang<sup>#</sup>, Lingxiao Wang, Kaixuan Li, Mengyao Zhao, Xiaohong Li, and <strong>Sen Chen*</strong></p>
-  <p class="paper-venue">TIFS 2026, CCF-A</p>
+  <p class="paper-venue">TIFS 2026, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TIFS.2026.3744620" target="_blank" rel="noopener">10.1109/TIFS.2026.3744620</a></p>
 
 
@@ -157,7 +168,7 @@
     <div class="paper-links"><a href="./pdf/J29-TOSEM2026-Mind the Data A Measurement Study on Public Multi-Source Vulnerability Data.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yuxin Zhang, <strong>Sen Chen*</strong>, Chengwei Liu, Lingling Fan, Zheli Liu, Yang Liu, and Xiaohong Li</p>
-  <p class="paper-venue">TOSEM 2026, CCF-A</p>
+  <p class="paper-venue">TOSEM 2026, CCF-A Research Paper</p>
 
 
   <p class="paper-details paper-version">Early Access only · author manuscript PDF</p>
@@ -170,7 +181,7 @@
     <div class="paper-links"><a href="./pdf/C64-SWGeno2026-Vulnerability Proof-of-Concepts in Software Supply Chain Real-World Usage Scenarios from the Perspective of Migration.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Wenjing Dang, Xiaohong Li, and <strong>Sen Chen*</strong></p>
-  <p class="paper-venue">SWGeno 2026, CCF-A Workshop <span class="paper-conference-date">· Conference dates <time datetime="2026-10-16">2026-10-16</time> · <a href="https://conf.researchr.org/home/ase-2026/swgeno-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">SWGeno 2026, CCF-A Workshop Paper <span class="paper-conference-date">· Conference dates <time datetime="2026-10-16">2026-10-16</time> · <a href="https://conf.researchr.org/home/ase-2026/swgeno-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3844178.3844647" target="_blank" rel="noopener">10.1145/3844178.3844647</a></p>
 
 
@@ -183,7 +194,7 @@
     <div class="paper-links"><a href="./pdf/C65-SWGeno2026-Seeing the Forest A Taxonomy-Guided Analysis and Improvement of Malicious PyPI Package Detectors.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Zibo Liu, Junjie Wang, and <strong>Sen Chen*</strong></p>
-  <p class="paper-venue">SWGeno 2026, CCF-A Workshop <span class="paper-conference-date">· Conference dates <time datetime="2026-10-16">2026-10-16</time> · <a href="https://conf.researchr.org/home/ase-2026/swgeno-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">SWGeno 2026, CCF-A Workshop Paper <span class="paper-conference-date">· Conference dates <time datetime="2026-10-16">2026-10-16</time> · <a href="https://conf.researchr.org/home/ase-2026/swgeno-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3844178.3844648" target="_blank" rel="noopener">10.1145/3844178.3844648</a></p>
 
 
@@ -196,7 +207,7 @@
     <div class="paper-links"><a href="./pdf/C66-ASE2026-One Is Not Enough The Untold Story of Multiple Security Patches for One Vulnerability.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Fangyuan Zhang, Lyuye Zhang<sup>*</sup>, Lingling Fan<sup>*</sup>, Chengwei Liu, Yinan Li, Liang Huang, Yang Liu, Zheli Liu, and <strong>Sen Chen</strong></p>
-  <p class="paper-venue">ASE 2026, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2026-10-12">2026-10-12</time> – <time datetime="2026-10-16">2026-10-16</time> · <a href="https://conf.researchr.org/home/ase-2026/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ASE 2026, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2026-10-12">2026-10-12</time> – <time datetime="2026-10-16">2026-10-16</time> · <a href="https://conf.researchr.org/home/ase-2026/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3832783.3837455" target="_blank" rel="noopener">10.1145/3832783.3837455</a></p>
 
 
@@ -209,7 +220,7 @@
     <div class="paper-links"><a href="./pdf/J25-JoS2026-AIntel-Agent A Threat Intelligence-Driven Multi-Agent Android Anti-Runtime Analysis Method.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Xinpeng Yan, Xiangyu Zhang, Lingling Fan<sup>*</sup>, Yucheng Su, <strong>Sen Chen</strong>, Zheli Liu, and Xiaochun Cao</p>
-  <p class="paper-venue">JoS 2026, CCF-A</p>
+  <p class="paper-venue">JoS 2026, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.13328/j.cnki.jos.007726" target="_blank" rel="noopener">10.13328/j.cnki.jos.007726</a></p>
 
   <p class="paper-details paper-version">Early Access PDF</p>
@@ -222,7 +233,7 @@
     <div class="paper-links"><a href="./pdf/C67-ISSTA2026-You are deceived in the pocket —— Intrusive Advertisements in Mobile Applications An Exploratory Study.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Miaoying Cai, Dongsun Kim<sup>*</sup>, Lingling Fan<sup>*</sup>, Xiangyu Zhang, and <strong>Sen Chen</strong></p>
-  <p class="paper-venue">ISSTA 2026, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2026-10-07">2026-10-07</time> – <time datetime="2026-10-09">2026-10-09</time> · <a href="https://conf.researchr.org/home/issta-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ISSTA 2026, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2026-10-07">2026-10-07</time> – <time datetime="2026-10-09">2026-10-09</time> · <a href="https://conf.researchr.org/home/issta-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3832186" target="_blank" rel="noopener">10.1145/3832186</a></p>
 
 
@@ -235,7 +246,7 @@
     <div class="paper-links"><a href="./pdf/J26-TMC2026-Knowledge is Power A Knowledge Graph-Based Approach for Mobile Malware Traceability Analysis.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yao Zhang<sup>#</sup>, Guangquan Xu<sup>#</sup>, Ruitao Feng<sup>*</sup>, Xiaohong Li<sup>*</sup>, <strong>Sen Chen</strong>, Zhenchang Xing, Yude Bai, Yongqiang Lyu, Wei Gong, Xibin Zhao</p>
-  <p class="paper-venue">TMC 2026, CCF-A</p>
+  <p class="paper-venue">TMC 2026, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TMC.2026.3673942" target="_blank" rel="noopener">10.1109/TMC.2026.3673942</a></p>
 
 
@@ -248,7 +259,7 @@
     <div class="paper-links"><a href="./pdf/J27-TSE2026-CodeS+ Towards Assessing the Generalization Ability of Code Models Under Distribution Shift.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Ziyue Shi<sup>#</sup>, Junjie Wang<sup>#</sup>, Yuejun Guo, Xiaofei Xie, Qiang Hu<sup>*</sup>, Maxime Cordy, <strong>Sen Chen</strong>, Mike Papadakis, Yves Le Traon, and Yongqiang Lyu</p>
-  <p class="paper-venue">TSE 2026, CCF-A</p>
+  <p class="paper-venue">TSE 2026, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2026.3668096" target="_blank" rel="noopener">10.1109/TSE.2026.3668096</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering, Volume 52, Issue 4, April 2026, Pages: 1515–1530.</p>
 
@@ -261,7 +272,7 @@
     <div class="paper-links"><a href="./pdf/C62-FSE2026-GadgetHunter Region-Based Neuro-Symbolic Detection of Java Deserialization Vulnerabilities.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Kaixuan Li, Jian Zhang<sup>*</sup>, Chong Wang, <strong>Sen Chen</strong>, Zong Cao, Min Zhang, and Yang Liu</p>
-  <p class="paper-venue">FSE 2026, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2026-07-05">2026-07-05</time> – <time datetime="2026-07-09">2026-07-09</time> · <a href="https://conf.researchr.org/dates/fse-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">FSE 2026, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2026-07-05">2026-07-05</time> – <time datetime="2026-07-09">2026-07-09</time> · <a href="https://conf.researchr.org/dates/fse-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3797065" target="_blank" rel="noopener">10.1145/3797065</a></p>
 
 
@@ -274,7 +285,7 @@
     <div class="paper-links"><a href="./pdf/J28-TSE2026-DeepFWI Identifying Bug-Sensitive Warnings with Multi-Modal Code-Warning Semantics.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Han Liu, Jian Zhang<sup>*</sup>, Cen Zhang, Xiaohan Zhang, Kaixuan Li, <strong>Sen Chen</strong>, Shang-Wei Lin, Yixiang Chen, Xinghua Li, and Yang Liu</p>
-  <p class="paper-venue">TSE 2026, CCF-A</p>
+  <p class="paper-venue">TSE 2026, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2026.3678424" target="_blank" rel="noopener">10.1109/TSE.2026.3678424</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering, Volume 52, Issue 5, May 2026, Pages: 1756–1772.</p>
 
@@ -287,7 +298,7 @@
     <div class="paper-links"><a href="./pdf/C61-ICSE2026-Towards Understanding and Characterizing Vulnerabilities in Intelligent Connected Vehicles through Real-World Exploits.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yuelin Wang, Yuqiao Ning, Yanbang Sun, Xiaofei Xie, Zhihua Xie, Yang Chen, Zhen Guo, Shihao Xue, Junjie Wang<sup>*</sup>, and <strong>Sen Chen</strong></p>
-  <p class="paper-venue">ICSE 2026, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2026-04-12">2026-04-12</time> – <time datetime="2026-04-18">2026-04-18</time> · <a href="https://conf.researchr.org/dates/icse-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ICSE 2026, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2026-04-12">2026-04-12</time> – <time datetime="2026-04-18">2026-04-18</time> · <a href="https://conf.researchr.org/dates/icse-2026" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3744916.3773223" target="_blank" rel="noopener">10.1145/3744916.3773223</a></p>
 
 
@@ -314,7 +325,7 @@
     <div class="paper-links"><a href="./pdf/J23-TSE2025-FCGHUNTER Towards Evaluating Robustness of Graph-Based Android Malware Detection.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Shiwen Song, Xiaofei Xie, Ruitao Feng, Qi Guo, and <strong>Sen Chen</strong></p>
-  <p class="paper-venue">TSE 2025, CCF-A</p>
+  <p class="paper-venue">TSE 2025, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2025.3626788" target="_blank" rel="noopener">10.1109/TSE.2025.3626788</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering, Volume 52, Issue 2, February 2026, Pages: 428–448.</p>
 
@@ -327,7 +338,7 @@
     <div class="paper-links"><a href="./pdf/C59-CCS2025-ForeDroid Scenario-Aware Analysis for Android Malware Detection and Explanation.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Jiaming Li<sup>#</sup>, <strong>Sen Chen<sup>#*</sup></strong>, Chunlian Wu, Yuxin Zhang, and Lingling Fan</p>
-  <p class="paper-venue">CCS 2025, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2025-10-13">2025-10-13</time> – <time datetime="2025-10-17">2025-10-17</time> · <a href="https://www.sigsac.org/ccs/CCS2025/accepted-papers/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">CCS 2025, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-10-13">2025-10-13</time> – <time datetime="2025-10-17">2025-10-17</time> · <a href="https://www.sigsac.org/ccs/CCS2025/accepted-papers/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3719027.3765207" target="_blank" rel="noopener">10.1145/3719027.3765207</a></p>
   <p class="paper-details">The ACM Conference on Computer and Communications Security, Taipei, Taiwan, Pages: 1379–1393.</p>
 
@@ -340,7 +351,7 @@
     <div class="paper-links"><a href="./pdf/C58-ASE2025-GlassWing A Tailored Static Analysis Approach for Flutter Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Xiangyu Zhang, Yucheng Su, Lingling Fan<sup>*</sup>, Miaoying Cai, and <strong>Sen Chen</strong></p>
-  <p class="paper-venue">ASE 2025, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2025-11-16">2025-11-16</time> – <time datetime="2025-11-20">2025-11-20</time> · <a href="https://conf.researchr.org/dates/ase-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ASE 2025, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-11-16">2025-11-16</time> – <time datetime="2025-11-20">2025-11-20</time> · <a href="https://conf.researchr.org/dates/ase-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ASE63991.2025.00050" target="_blank" rel="noopener">10.1109/ASE63991.2025.00050</a></p>
   <p class="paper-details">The 40th IEEE/ACM International Conference on Automated Software Engineering, 2025, Pages: 521–533.</p>
 
@@ -353,9 +364,9 @@
     <div class="paper-links"><a href="./pdf/C57-A-Mobile2025-DroidNative A Greedy-Constructed Large-Scale Indexing for Android Native Libraries.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Shiyang Zhang, Chengwei Liu, <strong>Sen Chen<sup>*</sup></strong>, Lyuye Zhang, and Yang Liu</p>
-  <p class="paper-venue">A-Mobile 2025, CCF-A Workshop <span class="paper-conference-date">· Conference dates <time datetime="2025-11-16">2025-11-16</time> · <a href="https://a-mobile.github.io/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">A-Mobile 2025, CCF-A Workshop Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-11-16">2025-11-16</time> · <a href="https://a-mobile.github.io/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ASEW67777.2025.00028" target="_blank" rel="noopener">10.1109/ASEW67777.2025.00028</a></p>
-  <p class="paper-details">ASE 2025 Workshop on Automated Software Engineering for Mobile Platforms (A-Mobile), 2025, Pages: 95–98.</p>
+  <p class="paper-details">ASE 2025 Workshop Paper on Automated Software Engineering for Mobile Platforms (A-Mobile), 2025, Pages: 95–98.</p>
 
   <details class="paper-funding"><summary>Funding</summary><div class="paper-funding-content"><p><strong>Grant IDs</strong> 62472309, NCRP25-P04-TAICeN</p><p>A CKNOWLEDGEMENTS This work was partially supported by the National Natural Science Foundation of China (No. 62472309) and the Na-tional Research Foundation Singapore and the Cyber Security Agency under the National Cybersecurity R&amp;D Programme (NCRP25-P04-TAICeN).</p><p><a href="./pdf/C57-A-Mobile2025-DroidNative A Greedy-Constructed Large-Scale Indexing for Android Native Libraries.pdf#page=4" target="_blank" rel="noopener">Source PDF · p. 4 ↗</a></p></div></details>
 </article>
@@ -366,7 +377,7 @@
     <div class="paper-links"><a href="./pdf/J23-JoS2025-HarmonyFlow.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yue Wang, <strong>Sen Chen<sup>*</sup></strong>, Jiaming Li, Wenjing Dang, Renchao Chai, Ziyue Shi, and Li Li</p>
-  <p class="paper-venue">JoS 2025, CCF-A</p>
+  <p class="paper-venue">JoS 2025, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.13328/j.cnki.jos.007477" target="_blank" rel="noopener">10.13328/j.cnki.jos.007477</a></p>
 
 
@@ -379,7 +390,7 @@
     <div class="paper-links"><a href="./pdf/J22-TSE2025-Open Source, Hidden Costs A Systematic Literature Review on OSS License Management.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Boyuan Li<sup>#</sup>, Chengwei Liu<sup>#</sup>, Lingling Fan<sup>*</sup>, <strong>Sen Chen</strong>, Zhenlin Zhang, and Zheli Liu</p>
-  <p class="paper-venue">TSE 2025, CCF-A</p>
+  <p class="paper-venue">TSE 2025, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2025.3586411" target="_blank" rel="noopener">10.1109/TSE.2025.3586411</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering, Volume 51, Issue 9, September 2025, Pages: 2432–2454.</p>
 
@@ -392,7 +403,7 @@
     <div class="paper-links"><a href="./pdf/C56-FSE2025-Drop the Golden Apples Identifying Third-Party Reuse by DB-Less Software Composition Analysis.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lyuye Zhang, Chengwei Liu<sup>*</sup>, Jiahui Wu, Shiyang Zhang, Chengyue Liu, Zhengzi Xu, <strong>Sen Chen</strong>, and Yang Liu</p>
-  <p class="paper-venue">FSE 2025, CCF-A, Companion <span class="paper-conference-date">· Conference dates <time datetime="2025-06-23">2025-06-23</time> – <time datetime="2025-06-27">2025-06-27</time> · <a href="https://conf.researchr.org/dates/fse-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">FSE 2025, CCF-A, Companion Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-06-23">2025-06-23</time> – <time datetime="2025-06-27">2025-06-27</time> · <a href="https://conf.researchr.org/dates/fse-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3696630.3728525" target="_blank" rel="noopener">10.1145/3696630.3728525</a></p>
   <p class="paper-details">The ACM International Conference on the Foundations of Software Engineering, Ideas, Visions and Reflections; Trondheim, Norway, 23 - 27 June 2025, Pages: 691–695.</p>
 
@@ -405,7 +416,7 @@
     <div class="paper-links"><a href="./pdf/J21-TOSEM2025-Beyond Decision：Android Malware Description Generation through Profiling Malicious Behavior Trajectory.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Chunlian Wu, <strong>Sen Chen<sup>*</sup></strong>, Jiaming Li, Renchao Chai, Lingling Fan, Xiaofei Xie, and Ruitao Feng</p>
-  <p class="paper-venue">TOSEM 2025, CCF-A</p>
+  <p class="paper-venue">TOSEM 2025, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3715909" target="_blank" rel="noopener">10.1145/3715909</a></p>
   <p class="paper-details">ACM Transactions on Software Engineering and Methodology, Volume 34, Issue 7, July 2025; Pages: 196:1–196:39.</p>
 
@@ -418,7 +429,7 @@
     <div class="paper-links"><a href="./pdf/C55-WWW2025-TensorJSFuzz Effective Testing of Web-Based Deep LearningFrameworks via Input-Constraint Extractio.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lili Quan, Xiaofei Xie, Qianyu Guo, Lingxiao Jiang, <strong>Sen Chen<sup>*</sup></strong>, Junjie Wang, and Xiaohong Li<sup>*</sup></p>
-  <p class="paper-venue">WWW 2025, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2025-04-28">2025-04-28</time> – <time datetime="2025-05-02">2025-05-02</time></span></p>
+  <p class="paper-venue">WWW 2025, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-04-28">2025-04-28</time> – <time datetime="2025-05-02">2025-05-02</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3696410.3714649" target="_blank" rel="noopener">10.1145/3696410.3714649</a></p>
   <p class="paper-details">Sydney, Australia, The Web Conference, 28 April - 2 May 2025, Pages: 3405–3414.</p>
 
@@ -431,7 +442,7 @@
     <div class="paper-links"><a href="./pdf/C54-ICSE2025-Dissecting Global Search A Simple yet Effective Method to Boost Individual Discrimination Testing and Repair.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lili Quan, Tianlin Li<sup>*</sup>, Xiaofei Xie, Zhenpeng Chen, <strong>Sen Chen</strong>, Lingxiao Jiang, and Xiaohong Li<sup>*</sup></p>
-  <p class="paper-venue">ICSE 2025, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2025-04-27">2025-04-27</time> – <time datetime="2025-05-03">2025-05-03</time> · <a href="https://conf.researchr.org/home/icse-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ICSE 2025, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-04-27">2025-04-27</time> – <time datetime="2025-05-03">2025-05-03</time> · <a href="https://conf.researchr.org/home/icse-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE55347.2025.00235" target="_blank" rel="noopener">10.1109/ICSE55347.2025.00235</a></p>
   <p class="paper-details">Ottawa, Ontario, Canada, The 47th IEEE/ACM International Conference on Software Engineering, Sun 27 April - Sat 3 May 2025, Pages: 1908–1920.</p>
 
@@ -444,7 +455,7 @@
     <div class="paper-links"><a href="./pdf/C53-ICSE2025-Scenario-Driven and Context-Aware Automated Accessibility Testing for Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yuxin Zhang, <strong>Sen Chen<sup>*</sup></strong>, Xiaofei Xie, Zibo Liu, and Lingling Fan</p>
-  <p class="paper-venue">ICSE 2025, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2025-04-27">2025-04-27</time> – <time datetime="2025-05-03">2025-05-03</time> · <a href="https://conf.researchr.org/home/icse-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ICSE 2025, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-04-27">2025-04-27</time> – <time datetime="2025-05-03">2025-05-03</time> · <a href="https://conf.researchr.org/home/icse-2025" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE55347.2025.00093" target="_blank" rel="noopener">10.1109/ICSE55347.2025.00093</a></p>
   <p class="paper-details">Ottawa, Ontario, Canada, The 47th IEEE/ACM International Conference on Software Engineering, Sun 27 April - Sat 3 May 2025, Pages: 2777–2789.</p>
 
@@ -470,7 +481,7 @@
     <div class="paper-links"><a href="./pdf/C51-ISSTA2025-Large Language Model Supply Chain Open Problems From the Security Perspective.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Qiang Hu, Xiaofei Xie, <strong>Sen Chen<sup>*</sup></strong>, Lili Quan, and Lei Ma</p>
-  <p class="paper-venue">ISSTA 2025, CCF-A, Companion <span class="paper-conference-date">· Conference dates <time datetime="2025-06-28">2025-06-28</time> · <a href="https://llmsc.github.io/archive/25/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ISSTA 2025, CCF-A, Companion Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-06-28">2025-06-28</time> · <a href="https://llmsc.github.io/archive/25/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3713081.3731747" target="_blank" rel="noopener">10.1145/3713081.3731747</a></p>
   <p class="paper-details">The 34th ACM SIGSOFT International Symposium on Software Testing and Analysis; Trondheim, Norway, 28 June 2025, Pages 169-173</p>
 
@@ -483,7 +494,7 @@
     <div class="paper-links"><a href="./pdf/C50-FSE2025-Aligning Core Aspects Improving Vulnerability Proof-of-Concepts via Cross-Source Insights.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lingxiao Wang, Wenjing Dang, Mengyao Zhang, Yue Wang, Xianzong Wu, and <strong>Sen Chen<sup>*</sup></strong></p>
-  <p class="paper-venue">FSE 2025, CCF-A, Companion <span class="paper-conference-date">· Conference dates <time datetime="2025-06-26">2025-06-26</time> – <time datetime="2025-06-27">2025-06-27</time></span></p>
+  <p class="paper-venue">FSE 2025, CCF-A, Companion Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-06-26">2025-06-26</time> – <time datetime="2025-06-27">2025-06-27</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3696630.3730572" target="_blank" rel="noopener">10.1145/3696630.3730572</a></p>
   <p class="paper-details">The 33rd ACM International Conference on the Foundations of Software Engineering; Trondheim, Norway, 26 - 27 June 2025, Pages 1774-1777.</p>
 
@@ -496,9 +507,9 @@
     <div class="paper-links"><a href="./pdf/C49-APR2025-Towards Unveiling Vulnerability Remediation Tactics from OSS Community.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lyuye Zhang, Jiahui Wu, Chengwei Liu, Kaixuan Li, <strong>Sen Chen</strong>, and Yang Liu</p>
-  <p class="paper-venue">APR 2025, CCF-A Workshop <span class="paper-conference-date">· Conference dates <time datetime="2025-04-29">2025-04-29</time> · <a href="https://program-repair.org/workshop-2025/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">APR 2025, CCF-A Workshop Paper <span class="paper-conference-date">· Conference dates <time datetime="2025-04-29">2025-04-29</time> · <a href="https://program-repair.org/workshop-2025/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/APR66717.2025.00010" target="_blank" rel="noopener">10.1109/APR66717.2025.00010</a></p>
-  <p class="paper-details">Ottawa, Ontario, Canada, The 6th International Workshop on Automated Program Repair, In conjunction with 47th International Conference on Software Engineering (ICSE 2025), Pages: 35–39.</p>
+  <p class="paper-details">Ottawa, Ontario, Canada, The 6th International Workshop Paper on Automated Program Repair, In conjunction with 47th International Conference on Software Engineering (ICSE 2025), Pages: 35–39.</p>
 
   <details class="paper-funding"><summary>Funding</summary><div class="paper-funding-content"><p>No funding statement was found in the local PDF.</p></div></details>
 </article>
@@ -523,7 +534,7 @@
     <div class="paper-links"><a href="./pdf/C48-FSE2024-Static Application Security Testing (SAST) Tools for Smart Contracts How Far Are We.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Kaixuan Li, Yue Xue, <strong>Sen Chen<sup>*</sup></strong>, Han Liu, Kairan Sun, Ming Hu, Haijun Wang, Yang Liu, and Yixiang Chen</p>
-  <p class="paper-venue">FSE 2024, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2024-07-15">2024-07-15</time> – <time datetime="2024-07-19">2024-07-19</time></span></p>
+  <p class="paper-venue">FSE 2024, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2024-07-15">2024-07-15</time> – <time datetime="2024-07-19">2024-07-19</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3660772" target="_blank" rel="noopener">10.1145/3660772</a></p>
   <p class="paper-details">Porto de Galinhas, Brazil, The 32th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering; Mon 15 - Fri 19 July 2024, Pages: 1447–1470.</p>
 
@@ -536,7 +547,7 @@
     <div class="paper-links"><a href="./pdf/J20-TSE2024-A Comprehensive Study on Static Application Security Testing SAST Tools for Android.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Jingyun Zhu<sup>#</sup>, Kaixuan Li<sup>#</sup>, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Junjie Wang, and Xiaofei Xie</p>
-  <p class="paper-venue">TSE 2024, CCF-A</p>
+  <p class="paper-venue">TSE 2024, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2024.3488041" target="_blank" rel="noopener">10.1109/TSE.2024.3488041</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering, Volume 50, Issue 12, December 2024, Pages: 3385–3402.</p>
 
@@ -549,7 +560,7 @@
     <div class="paper-links"><a href="./pdf/J19-TSE2024-Does the Vulnerability Threaten Our Projects Automated Vulnerable API Detection for Third-Party Libraries.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Fangyuan Zhang, Lingling Fan<sup>*</sup>, <strong>Sen Chen</strong>, Miaoying Cai, Sihan Xu, and Lida Zhao</p>
-  <p class="paper-venue">TSE 2024, CCF-A</p>
+  <p class="paper-venue">TSE 2024, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2024.3454960" target="_blank" rel="noopener">10.1109/TSE.2024.3454960</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering, Volume 50, Issue 11, November 2024, Pages: 2906–2920.</p>
 
@@ -562,7 +573,7 @@
     <div class="paper-links"><a href="./pdf/C47-ISSTA2024-PatchFinder A Two-Phase Approach to Security Patch Tracing for Disclosed Vulnerabilities in Open-Source Software.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Kaixuan Li, Jian Zhang<sup>*</sup>, <strong>Sen Chen</strong>, Han Liu, Yang Liu, and Yixiang Chen</p>
-  <p class="paper-venue">ISSTA 2024, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2024-09-16">2024-09-16</time> – <time datetime="2024-09-20">2024-09-20</time></span></p>
+  <p class="paper-venue">ISSTA 2024, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2024-09-16">2024-09-16</time> – <time datetime="2024-09-20">2024-09-20</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3650212.3680305" target="_blank" rel="noopener">10.1145/3650212.3680305</a></p>
   <p class="paper-details">The ACM SIGSOFT International Symposium on Software Testing and Analysis; Mon 16 - Fri 20 September 2024 Vienna, Austria, Pages: 590–602.</p>
 
@@ -575,7 +586,7 @@
     <div class="paper-links"><a href="./pdf/C46-ISSTA2024-Bugs in Pods Understanding Bugs in Container Runtime Systems.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Jiongchi Yu, Xiaofei Xie, Cen Zhang<sup>*</sup>, <strong>Sen Chen</strong>, Yuekang Li, and Wenbo Shen</p>
-  <p class="paper-venue">ISSTA 2024, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2024-09-16">2024-09-16</time> – <time datetime="2024-09-20">2024-09-20</time></span></p>
+  <p class="paper-venue">ISSTA 2024, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2024-09-16">2024-09-16</time> – <time datetime="2024-09-20">2024-09-20</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3650212.3680366" target="_blank" rel="noopener">10.1145/3650212.3680366</a></p>
   <p class="paper-details">The ACM SIGSOFT International Symposium on Software Testing and Analysis; Mon 16 - Fri 20 September 2024 Vienna, Austria, Pages: 1364–1376.</p>
 
@@ -615,7 +626,7 @@
     <div class="paper-links"><a href="./pdf/C43-ASE2023-EndWatch A Practical Method for Detecting Non-Termination in Real-World Software.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yao Zhang, Xiaofei Xie<sup>*</sup>, Yi Li, <strong>Sen Chen<sup>*</sup></strong>, Cen Zhang, and Xiaohong Li<sup>*</sup></p>
-  <p class="paper-venue">ASE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-09-11">2023-09-11</time> – <time datetime="2023-09-15">2023-09-15</time></span></p>
+  <p class="paper-venue">ASE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-09-11">2023-09-11</time> – <time datetime="2023-09-15">2023-09-15</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ASE56229.2023.00061" target="_blank" rel="noopener">10.1109/ASE56229.2023.00061</a></p>
   <p class="paper-details">Kirchberg, Luxembourg, The 38th IEEE/ACM International Conference on Automated Software Engineering; Mon 11 - Fri 15 September 2023, Pages:686--697.</p>
 
@@ -628,7 +639,7 @@
     <div class="paper-links"><a href="./pdf/C42-ASE2023-Scene-Driven Exploration and GUI Modeling for Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Xiangyu Zhang, Lingling fan<sup>*</sup>, <strong>Sen Chen</strong>, Yucheng Su, and Boyuan Li</p>
-  <p class="paper-venue">ASE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-09-11">2023-09-11</time> – <time datetime="2023-09-15">2023-09-15</time></span></p>
+  <p class="paper-venue">ASE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-09-11">2023-09-11</time> – <time datetime="2023-09-15">2023-09-15</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ASE56229.2023.00179" target="_blank" rel="noopener">10.1109/ASE56229.2023.00179</a></p>
   <p class="paper-details">Kirchberg, Luxembourg, The 38th IEEE/ACM International Conference on Automated Software Engineering; Mon 11 - Fri 15 September 2023, Pages:1251--1262.</p>
 
@@ -641,7 +652,7 @@
     <div class="paper-links"><a href="./pdf/C41-ASE2023-Mitigating Persistence of Open-Source Vulnerabilities in Maven Ecosystem.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lyuye Zhang, Chengwei Liu<sup>*</sup>, <strong>Sen Chen</strong>, Zhengzi Xu, Lingling Fan, Lida Zhao, Yiran Zhang and Yang Liu</p>
-  <p class="paper-venue">ASE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-09-11">2023-09-11</time> – <time datetime="2023-09-15">2023-09-15</time></span></p>
+  <p class="paper-venue">ASE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-09-11">2023-09-11</time> – <time datetime="2023-09-15">2023-09-15</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ASE56229.2023.00058" target="_blank" rel="noopener">10.1109/ASE56229.2023.00058</a></p>
   <p class="paper-details">Kirchberg, Luxembourg, The 38th IEEE/ACM International Conference on Automated Software Engineering; Mon 11 - Fri 15 September 2023, Pages:191--203.</p>
 
@@ -654,7 +665,7 @@
     <div class="paper-links"><a href="./pdf/C40-FSE2023-Automated and Context-Aware Repair of Color-Related Accessibility Issues for Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yuxin Zhang, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Chunyang Chen, Xiaohong Li</p>
-  <p class="paper-venue">FSE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-12-03">2023-12-03</time> – <time datetime="2023-12-09">2023-12-09</time></span></p>
+  <p class="paper-venue">FSE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-12-03">2023-12-03</time> – <time datetime="2023-12-09">2023-12-09</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3611643.3616329" target="_blank" rel="noopener">10.1145/3611643.3616329</a></p>
   <p class="paper-details">United States, The 31th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering; 3 December-9 December 2023, Pages:1255–1267.</p>
 
@@ -667,7 +678,7 @@
     <div class="paper-links"><a href="./pdf/C39-FSE2023-Software Composition Analysis for Vulnerability Detection An Empirical Study on Java Projects.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lida Zhao, <strong>Sen Chen<sup>*</sup></strong>, Zhengzi Xu, Chengwei Liu, lyuye Zhang, Jiahui Wu, Jun Sun, and Yang Liu</p>
-  <p class="paper-venue">FSE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-12-03">2023-12-03</time> – <time datetime="2023-12-09">2023-12-09</time></span></p>
+  <p class="paper-venue">FSE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-12-03">2023-12-03</time> – <time datetime="2023-12-09">2023-12-09</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3611643.3616299" target="_blank" rel="noopener">10.1145/3611643.3616299</a></p>
   <p class="paper-details">United States, The 31th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering; 3 December-9 December 2023, Pages: 960–972.</p>
 
@@ -680,7 +691,7 @@
     <div class="paper-links"><a href="./pdf/C38-FSE2023-Comparison and Evaluation on Static Application Security Test (SAST) Tools for Java.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Kaixuan Li<sup>#</sup>, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan, Ruitao Feng, Han Liu, Chengwei Liu, Yang Liu, Yixiang Chen<sup>*</sup></p>
-  <p class="paper-venue">FSE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-12-03">2023-12-03</time> – <time datetime="2023-12-09">2023-12-09</time></span></p>
+  <p class="paper-venue">FSE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-12-03">2023-12-03</time> – <time datetime="2023-12-09">2023-12-09</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3611643.3616262" target="_blank" rel="noopener">10.1145/3611643.3616262</a></p>
   <p class="paper-details">United States, The 31th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering; 3 December-9 December 2023, Pages:921–933.</p>
 
@@ -693,7 +704,7 @@
     <div class="paper-links"><a href="./pdf/C37-ISSTA2023-AComprehensive Study on Quality Assurance Tools for Java.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Han Liu<sup>#</sup>, <strong>Sen Chen<sup>#</sup></strong>, Ruitao Feng, Chengwei Liu, Kaixuan Li, Zhengzi Xu, Liming Nie, Yang Liu, and Yixiang Chen<sup>*</sup></p>
-  <p class="paper-venue">ISSTA 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-07-17">2023-07-17</time> – <time datetime="2023-07-21">2023-07-21</time></span></p>
+  <p class="paper-venue">ISSTA 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-07-17">2023-07-17</time> – <time datetime="2023-07-21">2023-07-21</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3597926.3598056" target="_blank" rel="noopener">10.1145/3597926.3598056</a></p>
   <p class="paper-details">United States, The 32nd International Symposium on Software Testing and Analysis; 17 July-21 July 2023, Pages:285–297.</p>
 
@@ -706,7 +717,7 @@
     <div class="paper-links"><a href="./pdf/C36-ICSE2023-Compatible Remediation on Vulnerabilities from Third-Party Libraries for Java Projects.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lvye Zhang, Chengwei Liu<sup>*</sup>, Zhengzi Xu, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Lida Zhao, Jiahui Wu, and Yang Liu</p>
-  <p class="paper-venue">ICSE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-05-14">2023-05-14</time> – <time datetime="2023-05-20">2023-05-20</time></span></p>
+  <p class="paper-venue">ICSE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-05-14">2023-05-14</time> – <time datetime="2023-05-20">2023-05-20</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE48619.2023.00212" target="_blank" rel="noopener">10.1109/ICSE48619.2023.00212</a></p>
   <p class="paper-details">The 45th International Conference on Software Engineering; Melbourne, Australia; 14 May-20 May; Pages: 2540–2552.</p>
 
@@ -719,7 +730,7 @@
     <div class="paper-links"><a href="./pdf/C35-ICSE2023-Compatibility Issue Detection for Android Apps Based on Path-Sensitive Semantic Analysis.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Sen Yang<sup>#</sup>, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan<sup>*</sup>, Sihan Xu, Zhanwei Hui, and Song Huang<sup>*</sup></p>
-  <p class="paper-venue">ICSE 2023, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2023-05-14">2023-05-14</time> – <time datetime="2023-05-20">2023-05-20</time></span></p>
+  <p class="paper-venue">ICSE 2023, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-05-14">2023-05-14</time> – <time datetime="2023-05-20">2023-05-20</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE48619.2023.00033" target="_blank" rel="noopener">10.1109/ICSE48619.2023.00033</a></p>
   <p class="paper-details">The 45th International Conference on Software Engineering; Melbourne, Australia; 14 May-20 May; Pages:257-269.</p>
 
@@ -732,7 +743,7 @@
     <div class="paper-links"><a href="./pdf/C34-ICSE2023-A Web-Based Tool for Using Storyboard of Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yuxin Zhang, <strong>Sen Chen<sup>*</sup></strong>, and Lingling Fan</p>
-  <p class="paper-venue">ICSE 2023, CCF-A, Demo <span class="paper-conference-date">· Conference dates <time datetime="2023-05-14">2023-05-14</time> – <time datetime="2023-05-20">2023-05-20</time></span></p>
+  <p class="paper-venue">ICSE 2023, CCF-A, Demo Paper <span class="paper-conference-date">· Conference dates <time datetime="2023-05-14">2023-05-14</time> – <time datetime="2023-05-20">2023-05-20</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE-Companion58688.2023.00037" target="_blank" rel="noopener">10.1109/ICSE-Companion58688.2023.00037</a></p>
   <p class="paper-details">The 45th International Conference on Software Engineering; demo track; Melbourne, Australia; 14 May-20 May; Pages:117-121.</p>
 
@@ -746,7 +757,7 @@
     <div class="paper-links"><a href="./pdf/J18-TDSC2022-Towards Understanding and Mitigating Audio Adversarial Examples for Speaker Recognition.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Guangke Chen, Zhe Zhao, Fu Song<sup>*</sup>, <strong>Sen Chen</strong>, Lingling Fan, Feng Wang, and Jiashui Wang</p>
-  <p class="paper-venue">TDSC 2022, CCF-A</p>
+  <p class="paper-venue">TDSC 2022, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TDSC.2022.3220673" target="_blank" rel="noopener">10.1109/TDSC.2022.3220673</a></p>
   <p class="paper-details">IEEE Transactions on Dependable and Secure Computing (Accepted on 11 November, 2022; Published on 1 September, 2023); Pages:3970-3987.</p>
 
@@ -759,7 +770,7 @@
     <div class="paper-links"><a href="./pdf/J17-TDSC2022-Multi-label Classification for Android Malware Based on Active Learning.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Qijing Qiao<sup>#</sup>, Ruitao Feng<sup>#</sup>, <strong>Sen Chen<sup>*</sup></strong>, Fei Zhang, and Xiaohong Li</p>
-  <p class="paper-venue">TDSC 2022, CCF-A</p>
+  <p class="paper-venue">TDSC 2022, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TDSC.2022.3213689" target="_blank" rel="noopener">10.1109/TDSC.2022.3213689</a></p>
   <p class="paper-details">IEEE Transactions on Dependable and Secure Computing (Accepted on 30 Sept., 2022; Published on), Early Access; Pages:1-18.</p>
   <p class="paper-details paper-version">Early Access only · author manuscript PDF</p>
@@ -772,7 +783,7 @@
     <div class="paper-links"><a href="./pdf/J16-TSE2022-Automatically Distilling Storyboard with Rich Features for Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Lingling Fan<sup>*</sup>, Chunyang Chen, and Yang Liu</p>
-  <p class="paper-venue">TSE 2022, CCF-A</p>
+  <p class="paper-venue">TSE 2022, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2022.3159548" target="_blank" rel="noopener">10.1109/TSE.2022.3159548</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering (Accepted on 28 February, 2022; Published on Volume: 49, Issue 2, 01 February 2023), Pages:667-683.</p>
 
@@ -785,7 +796,7 @@
     <div class="paper-links"><a href="./pdf/C33-ASE2022-AUSERA_Automated Security Vulnerability Detection for Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Yuxin Zhang, Lingling Fan, Jiaming Li, and Yang Liu</p>
-  <p class="paper-venue">ASE 2022, CCF-A, Demo <span class="paper-conference-date">· Conference dates <time datetime="2022-10-10">2022-10-10</time> – <time datetime="2022-10-14">2022-10-14</time></span></p>
+  <p class="paper-venue">ASE 2022, CCF-A, Demo Paper <span class="paper-conference-date">· Conference dates <time datetime="2022-10-10">2022-10-10</time> – <time datetime="2022-10-14">2022-10-14</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3551349.3559524" target="_blank" rel="noopener">10.1145/3551349.3559524</a></p>
   <p class="paper-details">The 37th IEEE/ACM International Conference on Automated Software Engineering, demo track, Michigan, United States, 10 October-14 October, Pages:154:1-154:5.</p>
 
@@ -798,7 +809,7 @@
     <div class="paper-links"><a href="./pdf/C32-ASE2022-Has My Release Disobeyed Semantic Versioning_Static Detection Based On Semantic Differencing.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lyuye Zhang, Chengwei Liu, Zhengzi Xu<sup>*</sup>, <strong>Sen Chen</strong>, Lingling Fan, Bihuan Chen, and Yang Liu</p>
-  <p class="paper-venue">ASE 2022, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2022-10-10">2022-10-10</time> – <time datetime="2022-10-14">2022-10-14</time></span></p>
+  <p class="paper-venue">ASE 2022, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2022-10-10">2022-10-10</time> – <time datetime="2022-10-14">2022-10-14</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3551349.3556956" target="_blank" rel="noopener">10.1145/3551349.3556956</a></p>
   <p class="paper-details">The 37th IEEE/ACM International Conference on Automated Software Engineering, Michigan, United States, 10 October-14 October, Pages:51:1-51:12.</p>
 
@@ -811,7 +822,7 @@
     <div class="paper-links"><a href="./pdf/C31-ASE2022-Towards Understanding the Faults of JavaScript-Based Deep Learning Systems.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lili Quan, Qianyu Guo, Xiaofei Xie, <strong>Sen Chen<sup>*</sup></strong>, Xiaohong Li<sup>*</sup>, and Yang Liu</p>
-  <p class="paper-venue">ASE 2022, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2022-10-10">2022-10-10</time> – <time datetime="2022-10-14">2022-10-14</time></span></p>
+  <p class="paper-venue">ASE 2022, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2022-10-10">2022-10-10</time> – <time datetime="2022-10-14">2022-10-14</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3551349.3560427" target="_blank" rel="noopener">10.1145/3551349.3560427</a></p>
   <p class="paper-details">The 37th IEEE/ACM International Conference on Automated Software Engineering, Michigan, United States, 10 October-14 October, Pages:105:1-105:13.</p>
 
@@ -824,7 +835,7 @@
     <div class="paper-links"><a href="./pdf/J15-TDSC2022-AS2T Arbitrary Source-To-Target Adversarial Attack on Speaker Recognition Systems.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Guangke Chen, Zhen Zhao, Fu Song<sup>*</sup>, <strong>Sen Chen</strong>, Lingling Fan, and Yang Liu</p>
-  <p class="paper-venue">TDSC 2022, CCF-A</p>
+  <p class="paper-venue">TDSC 2022, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TDSC.2022.3189397" target="_blank" rel="noopener">10.1109/TDSC.2022.3189397</a></p>
   <p class="paper-details">IEEE Transactions on Dependable and Secure Computing (Accepted on 08 July, 2022, Published on); Pages:1-17.</p>
   <p class="paper-details paper-version">Early Access only · author manuscript PDF</p>
@@ -837,7 +848,7 @@
     <div class="paper-links"><a href="./pdf/C30-FSE2022-Large-Scale Analysis of Non-Termination Bugs in Real-World OSS Projects.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Xiuhan Shi, Xiaofei Xie, Yi Li, Yao Zhang, <strong>Sen Chen<sup>*</sup></strong>, and Xiaohong Li<sup>*</sup></p>
-  <p class="paper-venue">FSE 2022, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2022-11-14">2022-11-14</time> – <time datetime="2022-11-16">2022-11-16</time></span></p>
+  <p class="paper-venue">FSE 2022, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2022-11-14">2022-11-14</time> – <time datetime="2022-11-16">2022-11-16</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3540250.3549129" target="_blank" rel="noopener">10.1145/3540250.3549129</a></p>
   <p class="paper-details">The 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering, Singapore, 14th-16th November, 2022; Pages 256–268.</p>
 
@@ -850,7 +861,7 @@
     <div class="paper-links"><a href="./pdf/C29-ICSE2022-Demystifying the Vulnerability Propagation and Its Evolution via Dependency Trees in the NPM Ecosystem.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Chengwei Liu, <strong>Sen Chen<sup>*</sup></strong>, Lingling Fan, Bihuan Chen, Yang Liu, and Xin Peng</p>
-  <p class="paper-venue">ICSE 2022, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2022-05-21">2022-05-21</time> – <time datetime="2022-05-29">2022-05-29</time></span></p>
+  <p class="paper-venue">ICSE 2022, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2022-05-21">2022-05-21</time> – <time datetime="2022-05-29">2022-05-29</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3510003.3510142" target="_blank" rel="noopener">10.1145/3510003.3510142</a></p>
   <p class="paper-details">The 44th International Conference on Software Engineering, Pittsburgh, PA, USA, 21 May-29 May, 2022; Pages 672-684.</p>
 
@@ -863,7 +874,7 @@
     <div class="paper-links"><a href="./pdf/J14-TSE2022-Demystifying Performance Regressions in String Solvers.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yao Zhang, Xiaofei Xie, Yi Li, Yun Lin, <strong>Sen Chen<sup>*</sup></strong>, Yang Liu, and Xiaohong Li</p>
-  <p class="paper-venue">TSE 2022, CCF-A</p>
+  <p class="paper-venue">TSE 2022, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2022.3168373" target="_blank" rel="noopener">10.1109/TSE.2022.3168373</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering (Accepted on 4 April, 2022; Published on Volume: 49, Issue: 3, 01 March 2023), Pages:947-961.</p>
 
@@ -876,7 +887,7 @@
     <div class="paper-links"><a href="./pdf/J13-SCIS2022-ArgusDroid Detecting Android Malware Variants by Mining Permission-API Knowledge Graph.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Yude Bai, <strong>Sen Chen<sup>*</sup></strong>, Zhenchang Xing, and Xiaohong Li<sup>*</sup></p>
-  <p class="paper-venue">SCIS 2022, CCF-A</p>
+  <p class="paper-venue">SCIS 2022, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1007/s11432-021-3414-7" target="_blank" rel="noopener">10.1007/s11432-021-3414-7</a></p>
   <p class="paper-details">The Science China Information Sciences (Accepted on 24 Jan, 2022, Published on September 2023); Pages: 192101:1–192101:19.</p>
 
@@ -916,7 +927,7 @@
     <div class="paper-links"><a href="./pdf/J12-TSE2021-Accessible or Not An Empirical Investigation of Android App Accessibility.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Chunyang Chen<sup>*</sup>, Lingling Fan<sup>*</sup>, Mingming Fan, Xian Zhan, and Yang Liu</p>
-  <p class="paper-venue">TSE 2021, CCF-A</p>
+  <p class="paper-venue">TSE 2021, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2021.3108162" target="_blank" rel="noopener">10.1109/TSE.2021.3108162</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering (Accepted 30 on August, 2021; Published on Volume: 48, Issue: 10, 01 Oct. 2022), Pages: 3954-3968.</p>
 
@@ -929,7 +940,7 @@
     <div class="paper-links"><a href="./pdf/J11-TOSEM2021-Detecting and Augmenting Missing Key Aspects in Vulnerability Descriptions.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Hao Guo, <strong>Sen Chen<sup>*</sup></strong>, Zhenchang Xing, Xiaohong Li<sup>*</sup>, Yude Bai, and Jiamou Sun</p>
-  <p class="paper-venue">TOSEM 2021, CCF-A</p>
+  <p class="paper-venue">TOSEM 2021, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3498537" target="_blank" rel="noopener">10.1145/3498537</a></p>
   <p class="paper-details">ACM Transactions on Software Engineering and Methodology (Accepted on 30 November, 2021; Published on Volume: 31, Issue: 3, July 2022); Pages: 49:1–49:27.</p>
 
@@ -942,7 +953,7 @@
     <div class="paper-links"><a href="./pdf/J10-TSE2021-Research on Third-Party Libraries in Android Apps A Taxonomy and Systematic Literature Review.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Xian Zhan, Tianming Liu, Lingling Fan<sup>*</sup>, Li Li, <strong>Sen Chen</strong>, Yang Liu, and Xiapu Luo<sup>*</sup></p>
-  <p class="paper-venue">TSE 2021, CCF-A</p>
+  <p class="paper-venue">TSE 2021, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2021.3114381" target="_blank" rel="noopener">10.1109/TSE.2021.3114381</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering (Accepted 21 September, 2021; Published on Volume: 48, Issue: 10, 01 Oct. 2022); Pages: 4181-4213.</p>
 
@@ -955,7 +966,7 @@
     <div class="paper-links"><a href="./pdf/C26-IEEE S&amp;P2021-Who is Real Bob Adversarial Attacks on Speaker Recognition Systems.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Guangke Chen<sup>#</sup>, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan, Xiaoning Du, Zhe Zhao, Fu Song<sup>*</sup>, and Yang Liu</p>
-  <p class="paper-venue">IEEE S&amp;P 2021, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2021-05-24">2021-05-24</time> – <time datetime="2021-05-27">2021-05-27</time></span></p>
+  <p class="paper-venue">IEEE S&amp;P 2021, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2021-05-24">2021-05-24</time> – <time datetime="2021-05-27">2021-05-27</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/SP40001.2021.00004" target="_blank" rel="noopener">10.1109/SP40001.2021.00004</a></p>
   <p class="paper-details">The 42nd IEEE Symposium on Security and Privacy, San Francisco, CA, USA, 24 May-27 May, 2021; Pages 694-711.</p>
 
@@ -968,7 +979,7 @@
     <div class="paper-links"><a href="./pdf/C25-ICSE2021-ATVHunter Reliable Version Detection of Third-Party Libraries for Vulnerability Identification in Android Applications.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Xian Zhan, Lingling Fan, <strong>Sen Chen</strong>, Feng Wu, Tianming Liu, Xiapu Luo, and Yang Liu</p>
-  <p class="paper-venue">ICSE 2021, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2021-05-25">2021-05-25</time> – <time datetime="2021-05-28">2021-05-28</time></span></p>
+  <p class="paper-venue">ICSE 2021, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2021-05-25">2021-05-25</time> – <time datetime="2021-05-28">2021-05-28</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE43902.2021.00150" target="_blank" rel="noopener">10.1109/ICSE43902.2021.00150</a></p>
   <p class="paper-details">The 43rd International Conference on Software Engineering, Madrid, Spain, 25 May-28 May, 2021; Pages 1695-1707.</p>
 
@@ -981,7 +992,7 @@
     <div class="paper-links"><a href="./pdf/J9-IJIS2021-Advanced Evasion Attacks and Mitigations on Practical ML-Based Phishing Website Classifiers.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Fu Song<sup>*</sup>, Yusi Lei, <strong>Sen Chen</strong>, Lingling Fan, and Yang Liu</p>
-  <p class="paper-venue">IJIS 2021, SCI-Q1</p>
+  <p class="paper-venue">IJIS 2021, SCI-Q1 Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1002/int.22510" target="_blank" rel="noopener">10.1002/int.22510</a></p>
   <p class="paper-details">The International Journal of Intelligent Systems, Volume 36, Number 9, 2021; Pages: 5210–5240.</p>
 
@@ -1007,7 +1018,7 @@
     <div class="paper-links"><a href="./pdf/J8-FCS2021-VenomAttack Automated and Adaptive Activity Hijacking in Android.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Pu Sun<sup>#</sup>, <strong>Sen Chen<sup>#</sup></strong>, Lingling Fan, Penfei Gao, Fu Song<sup>*</sup>, and Min Yang</p>
-  <p class="paper-venue">FCS, CCF-B</p>
+  <p class="paper-venue">FCS, SCI-Q1 Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1007/s11704-021-1126-x" target="_blank" rel="noopener">10.1007/s11704-021-1126-x</a></p>
   <p class="paper-details">The Frontiers of Computer Science (Accepted on 19 Aug, 2021, Published on 2023, 17(1): 171801); Pages 171801.</p>
 
@@ -1020,7 +1031,7 @@
     <div class="paper-links"><a href="./pdf/J7-SCIS2021-Towards Characterizing Bug Fixes through Dependency-Level Changes.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Di Cui, Lingling Fan, <strong>Sen Chen</strong>, Yuanfang Cai, Qinghua Zheng, Yang Liu, and Ting Liu<sup>*</sup></p>
-  <p class="paper-venue">SCIS 2021, CCF-A</p>
+  <p class="paper-venue">SCIS 2021, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1007/s11432-020-3317-2" target="_blank" rel="noopener">10.1007/s11432-020-3317-2</a></p>
   <p class="paper-details">Science China Information Sciences (SCIS) (Accepted on 28 July, 2021, Published on 10 June 2022); Pages 1-19.</p>
 
@@ -1086,7 +1097,7 @@
     <div class="paper-links"><a href="./pdf/C19-ICSE2020-An Empirical Assessment of Security Risks of Global Android Banking Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Lingling Fan, Guozhu Meng, Ting Su, Minhui Xue, Yinxing Xue, Yang Liu, and Lihua Xu</p>
-  <p class="paper-venue">ICSE 2020, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2020-07-06">2020-07-06</time> – <time datetime="2020-07-11">2020-07-11</time> · <a href="https://2020.icse-conferences.org/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ICSE 2020, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2020-07-06">2020-07-06</time> – <time datetime="2020-07-11">2020-07-11</time> · <a href="https://2020.icse-conferences.org/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3377811.3380417" target="_blank" rel="noopener">10.1145/3377811.3380417</a></p>
   <p class="paper-details">The 42nd International Conference on Software Engineering, Virtual conference; Pages 1310–1322.</p>
 
@@ -1099,7 +1110,7 @@
     <div class="paper-links"><a href="./pdf/J6-TSE2020-ATOM Commit Message Generation Based on Abstract Syntax Tree and Hybrid Ranking.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Shangqing Liu, Cuiyun Gao<sup>*</sup>, <strong>Sen Chen</strong>, Lun Yiu Nie, and Yang Liu</p>
-  <p class="paper-venue">TSE 2020, CCF-A</p>
+  <p class="paper-venue">TSE 2020, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2020.3038681" target="_blank" rel="noopener">10.1109/TSE.2020.3038681</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering (Accepted on 17 November 2020; Published on Volume: 48, Issue: 5, 01 May 2022); Pages: 1800-1817.</p>
 
@@ -1112,7 +1123,7 @@
     <div class="paper-links"><a href="./pdf/J5-TIFS-A Performance-Sensitive Malware Detection System Using Deep Learning on Mobile Devices.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Ruitao Feng, <strong>Sen Chen<sup>*</sup></strong>, Xiaofei Xie, Guozhu Meng, Shang-Wei Lin, and Yang Liu</p>
-  <p class="paper-venue">TIFS 2020, CCF-A</p>
+  <p class="paper-venue">TIFS 2020, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TIFS.2020.3025436" target="_blank" rel="noopener">10.1109/TIFS.2020.3025436</a></p>
   <p class="paper-details">IEEE Transactions on Information Forensics and Security; Volume 16, 2021, Pages 1563-1578.</p>
 
@@ -1125,7 +1136,7 @@
     <div class="paper-links"><a href="./pdf/J4-TOSEM-Why an Android App Is Classified as Malware Toward Malware Classification Interpretation.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Bozhi Wu, <strong>Sen Chen<sup>*</sup></strong>, Cuiyun Gao, Lingling Fan, Yang Liu, Weiping Wen, and Michael R. Lyu</p>
-  <p class="paper-venue">TOSEM 2020, CCF-A</p>
+  <p class="paper-venue">TOSEM 2020, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3423096" target="_blank" rel="noopener">10.1145/3423096</a></p>
   <p class="paper-details">ACM Transactions on Software Engineering and Methodology; Volume 30, Issue 2, March 2021, Article No.: 21, Pages: 21:1–21:29.</p>
 
@@ -1138,7 +1149,7 @@
     <div class="paper-links"><a href="./pdf/C18-USENIX Security2020-iOS, Your OS, Everybody‘s OS Vetting and Analyzing Network Services of iOS Applications.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Zhushou Tang, Ke Tang, Minhui Xue, Yuan Tian, <strong>Sen Chen</strong>, Muhammad Ikram, Tielei Wang, and Haojin Zhu</p>
-  <p class="paper-venue">USENIX Security 2020, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2020-08-12">2020-08-12</time> – <time datetime="2020-08-14">2020-08-14</time></span></p>
+  <p class="paper-venue">USENIX Security 2020, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2020-08-12">2020-08-12</time> – <time datetime="2020-08-14">2020-08-14</time></span></p>
 
   <p class="paper-details">The 29th USENIX Security Symposium, Boston, MA, USA, 12 August-14 August, 2020; Pages 2415-2432.</p>
 
@@ -1151,7 +1162,7 @@
     <div class="paper-links"><a href="./pdf/J3-TSE2020-Why My App Crashes Understanding and Benchmarking Framework-specific Exceptions of Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Ting Su, Lingling Fan<sup>*</sup>, <strong>Sen Chen</strong>, Yang Liu, Lihua Xu, Geguang Pu<sup>*</sup>, and Zhendong Su</p>
-  <p class="paper-venue">TSE 2020, CCF-A</p>
+  <p class="paper-venue">TSE 2020, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TSE.2020.3013438" target="_blank" rel="noopener">10.1109/TSE.2020.3013438</a></p>
   <p class="paper-details">IEEE Transactions on Software Engineering (Accepted on 31 July, 2020; Published on Volume: 48, Issue: 4, 01 April 2022); Pages: 1115-1137.</p>
 
@@ -1164,7 +1175,7 @@
     <div class="paper-links"><a href="./pdf/C17-ASE2020-Automated Third-Party Library Detection for Android Applications Are We There Yet.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Xian Zhan<sup>*</sup>, Lingling Fan<sup>*</sup>, Tianming Liu, <strong>Sen Chen</strong>, Li Li, Haoyu Wang, Yifei Xu, Xiapu Luo, and Yang Liu</p>
-  <p class="paper-venue">ASE 2020, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2020-09-21">2020-09-21</time> – <time datetime="2020-09-25">2020-09-25</time> · <a href="https://conf.researchr.org/home/ase-2020" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">ASE 2020, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2020-09-21">2020-09-21</time> – <time datetime="2020-09-25">2020-09-25</time> · <a href="https://conf.researchr.org/home/ase-2020" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3324884.3416582" target="_blank" rel="noopener">10.1145/3324884.3416582</a></p>
   <p class="paper-details">The 35th IEEE/ACM International Conference on Automated Software Engineering, Virtual conference; Pages: 919-930.</p>
 
@@ -1217,7 +1228,7 @@
     <div class="paper-links"><a href="./pdf/J2-TDSC2019-GUI-Squatting Attack Automated Generation of Android Phishing Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Lingling Fan<sup>*</sup>, Chunyang Chen, Minhui Xue, Yang Liu, and Lihua Xu</p>
-  <p class="paper-venue">TDSC 2019, CCF-A</p>
+  <p class="paper-venue">TDSC 2019, CCF-A Research Paper</p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/TDSC.2019.2956035" target="_blank" rel="noopener">10.1109/TDSC.2019.2956035</a></p>
   <p class="paper-details">Transactions on Dependable and Secure Computing (Accepted on 26 November, 2019; Published on Volume: 18, Issue: 6, 01 Nov.-Dec. 2021); Pages: 2551-2568.</p>
 
@@ -1230,7 +1241,7 @@
     <div class="paper-links"><a href="./pdf/C13-ICSE2019-StoryDroid Automated Generation of Storyboard for Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Lingling Fan, Chunyang Chen, Ting Su, Wenhe Li, Yang Liu, and Lihua Xu</p>
-  <p class="paper-venue">ICSE 2019, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2019-05-25">2019-05-25</time> – <time datetime="2019-06-01">2019-06-01</time></span></p>
+  <p class="paper-venue">ICSE 2019, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2019-05-25">2019-05-25</time> – <time datetime="2019-06-01">2019-06-01</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE.2019.00070" target="_blank" rel="noopener">10.1109/ICSE.2019.00070</a></p>
   <p class="paper-details">The 41st International Conference on Software Engineering, Montréal, QC, Canada, 25 May-1 June, 2019; Pages: 596-607.</p>
 
@@ -1243,9 +1254,9 @@
     <div class="paper-links"><a href="./pdf/C12-ICSE2019-A Large-Scale Empirical Study on Industrial.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Chongbin Tang<sup>#</sup>, <strong>Sen Chen</strong><sup>#</sup>, Lingling Fan<sup>*</sup>, Lihua Xu, Yang Liu, Zhushou Tang and Liang Dou<sup>*</sup></p>
-  <p class="paper-venue">ICSE 2019, CCF-A, SEIP <span class="paper-conference-date">· Conference dates <time datetime="2019-05-25">2019-05-25</time> – <time datetime="2019-06-01">2019-06-01</time></span></p>
-  <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE-SEIP.2019.00028" target="_blank" rel="noopener">10.1109/ICSE-SEIP.2019.00028</a></p>
-  <p class="paper-details">The 41st ACM/IEEE International Conference on Software Engineering, Software-Engineering-in-Practice Track (SEIP), Montréal, QC, Canada, 25 May-1 June, 2019; Pages: 183-192.</p>
+  <p class="paper-venue">ICSE 2019, CCF-A, SEIP Paper <span class="paper-conference-date">· Conference dates <time datetime="2019-05-25">2019-05-25</time> – <time datetime="2019-06-01">2019-06-01</time></span></p>
+  <p class="paper-details">DOI <a href="https://doi.org/10.1109/ICSE-SEIP Paper.2019.00028" target="_blank" rel="noopener">10.1109/ICSE-SEIP Paper.2019.00028</a></p>
+  <p class="paper-details">The 41st ACM/IEEE International Conference on Software Engineering, Software-Engineering-in-Practice Track (SEIP Paper), Montréal, QC, Canada, 25 May-1 June, 2019; Pages: 183-192.</p>
 
   <details class="paper-funding"><summary>Funding</summary><div class="paper-funding-content"><p><strong>Grant IDs</strong> 61502170, 18511106202, 18511103802, NGF-2017-03-033, CRDCG2017-S04</p><p>A CKNOWLEDGEMENT This research is funded by NSFC Grant 61502170, and the Science and Technology Commission of Shanghai Municipal-ity (No. 18511106202 and No. 18511103802), NTU Research Grant NGF-2017-03-033 and NRF Grant CRDCG2017-S04.</p><p><a href="./pdf/C12-ICSE2019-A Large-Scale Empirical Study on Industrial.pdf#page=10" target="_blank" rel="noopener">Source PDF · p. 10 ↗</a></p></div></details>
 </article>
@@ -1256,7 +1267,7 @@
     <div class="paper-links"><a href="./pdf/C11-ASE2019-An Empirical Study towards Characterizing Deep Learning Development and Deployment across Different Frameworks and Platforms.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Qianyu Guo, <strong>Sen Chen</strong><sup>*</sup>, Xiaofei Xie, Lei Ma, Qiang Hu, Hongtao Liu, Yang Liu, Jianjun Zhao, and Xiaohong Li<sup>*</sup></p>
-  <p class="paper-venue">ASE 2019, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2019-11-11">2019-11-11</time> – <time datetime="2019-11-15">2019-11-15</time></span></p>
+  <p class="paper-venue">ASE 2019, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2019-11-11">2019-11-11</time> – <time datetime="2019-11-15">2019-11-15</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/ASE.2019.00080" target="_blank" rel="noopener">10.1109/ASE.2019.00080</a></p>
   <p class="paper-details">The 34th IEEE/ACM International Conference on Automated Software Engineering, San Diego, California, United States, 11 November-15 November, 2019; Pages: 810-822.</p>
 
@@ -1282,7 +1293,7 @@
     <div class="paper-links"><a href="./pdf/C9-AI4Mobile2019-Automated Cross-Platform GUI Code Generation for Mobile Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Lingling Fan, Ting Su, Lei Ma, Yang Liu and Lihua Xu</p>
-  <p class="paper-venue">SANER 2019, CCF-B Workshop <span class="paper-conference-date">· Conference dates <time datetime="2019-02-24">2019-02-24</time> · <a href="https://ai4mobile.github.io/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">SANER 2019, CCF-B Workshop Paper <span class="paper-conference-date">· Conference dates <time datetime="2019-02-24">2019-02-24</time> · <a href="https://ai4mobile.github.io/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/AI4Mobile.2019.8672718" target="_blank" rel="noopener">10.1109/AI4Mobile.2019.8672718</a></p>
   <p class="paper-details">The 26th IEEE International Conference on Software Analysis, Evolution, and Reengineering, AI4Mobile workshop, Hangzhou, China; Pages: 13-16.</p>
 
@@ -1295,7 +1306,7 @@
     <div class="paper-links"><a href="./pdf/C8-AI4Mobile2019-How Can We Craft Large-Scale Android Malware An Automated Poisoning Attack.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Minhui Xue, Lingling Fan, Lei Ma, Yang Liu and Lihua Xu</p>
-  <p class="paper-venue">SANER 2019, CCF-B Workshop <span class="paper-conference-date">· Conference dates <time datetime="2019-02-24">2019-02-24</time> · <a href="https://ai4mobile.github.io/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
+  <p class="paper-venue">SANER 2019, CCF-B Workshop Paper <span class="paper-conference-date">· Conference dates <time datetime="2019-02-24">2019-02-24</time> · <a href="https://ai4mobile.github.io/" target="_blank" rel="noopener">Schedule ↗</a></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1109/AI4Mobile.2019.8672691" target="_blank" rel="noopener">10.1109/AI4Mobile.2019.8672691</a></p>
   <p class="paper-details">The 26th IEEE International Conference on Software Analysis, Evolution, and Reengineering, AI4Mobile workshop, Hangzhou, China; Pages: 21-24.</p>
 
@@ -1309,7 +1320,7 @@
     <div class="paper-links"><a href="./pdf/C7-ESECFSE2018-Are Mobile Banking Apps Secure What Can be Improved.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Ting Su<sup>*</sup>, Lingling Fan, Guozhu Meng, Minhui Xue, Yang Liu, and Lihua Xu<sup>*</sup></p>
-  <p class="paper-venue">ESEC/FSE 2018, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2018-11-04">2018-11-04</time> – <time datetime="2018-11-09">2018-11-09</time></span></p>
+  <p class="paper-venue">ESEC/FSE 2018, CCF-A Industry Track<span class="paper-conference-date">· Conference dates <time datetime="2018-11-04">2018-11-04</time> – <time datetime="2018-11-09">2018-11-09</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3236024.3275523" target="_blank" rel="noopener">10.1145/3236024.3275523</a></p>
   <p class="paper-details">The 26th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering, Lake Buena Vista, Florida, United States, 4 November-9 November, 2018; Pages 797–802.</p>
 
@@ -1322,7 +1333,7 @@
     <div class="paper-links"><a href="./pdf/C6-ASE2018-Efficiently Manifesting Asynchronous Programming Errors in Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lingling Fan, Ting Su<sup>*</sup>, <strong>Sen Chen</strong>, Guozhu Meng, Yang Liu, Lihua Xu and Geguang Pu</p>
-  <p class="paper-venue">ASE 2018, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2018-09-03">2018-09-03</time> – <time datetime="2018-09-07">2018-09-07</time></span></p>
+  <p class="paper-venue">ASE 2018, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2018-09-03">2018-09-03</time> – <time datetime="2018-09-07">2018-09-07</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3238147.3238170" target="_blank" rel="noopener">10.1145/3238147.3238170</a></p>
   <p class="paper-details">The 33rd IEEE/ACM International Conference on Automated Software Engineering, Montpellier, France, 3 September-7 September, 2018; Pages 486–497.</p>
 
@@ -1335,7 +1346,7 @@
     <div class="paper-links"><a href="./pdf/C5-ICSE2018-Large-Scale Analysis of Framework-Specific Exceptions in Android Apps.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lingling Fan<sup>#</sup>, Ting Su<sup>#*</sup>, <strong>Sen Chen</strong>, Guozhu Meng, Yang Liu, Lihua Xu<sup>*</sup>, Geguang Pu<sup>*</sup>, and Zhendong Su</p>
-  <p class="paper-venue">ICSE 2018, CCF-A <span class="paper-conference-date">· Conference dates <time datetime="2018-05-27">2018-05-27</time> – <time datetime="2018-06-03">2018-06-03</time></span></p>
+  <p class="paper-venue">ICSE 2018, CCF-A Research Paper <span class="paper-conference-date">· Conference dates <time datetime="2018-05-27">2018-05-27</time> – <time datetime="2018-06-03">2018-06-03</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/3180155.3180222" target="_blank" rel="noopener">10.1145/3180155.3180222</a></p>
   <p class="paper-details">The 40th International Conference on Software Engineering, Gothenburg, Sweden, 27 May-3 June, 2018; Pages 408–419.</p>
 
@@ -1376,7 +1387,7 @@
     <div class="paper-links"><a href="./pdf/C3-CCS2016-Accuracy vs. Time Cost Detecting Android Malware through Pareto Ensemble Pruning.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors">Lingling Fan, Minhui Xue, <strong>Sen Chen</strong>, Lihua Xu, and Haojin Zhu</p>
-  <p class="paper-venue">CCS 2016, CCF-A Poster <span class="paper-conference-date">· Conference dates <time datetime="2016-10-24">2016-10-24</time> – <time datetime="2016-10-28">2016-10-28</time></span></p>
+  <p class="paper-venue">CCS 2016, CCF-A Poster Paper <span class="paper-conference-date">· Conference dates <time datetime="2016-10-24">2016-10-24</time> – <time datetime="2016-10-28">2016-10-28</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/2976749.2989055" target="_blank" rel="noopener">10.1145/2976749.2989055</a></p>
   <p class="paper-details">The ACM Conference on Computer and Communications Security, Vienna, Austria, 24 October-28 October, 2016; Pages 1748–1750.</p>
 
@@ -1389,7 +1400,7 @@
     <div class="paper-links"><a href="./pdf/C2-MobiCom2016-Towards Adversarial Detection of Mobile Malware.pdf" target="_blank" rel="noopener">PDF ↗</a></div>
   </div>
   <p class="paper-authors"><strong>Sen Chen</strong>, Minhui Xue, and Lihua Xu</p>
-  <p class="paper-venue">MobiCom 2016, CCF-A Poster <span class="paper-conference-date">· Conference dates <time datetime="2016-10-03">2016-10-03</time> – <time datetime="2016-10-07">2016-10-07</time></span></p>
+  <p class="paper-venue">MobiCom 2016, CCF-A Poster Paper <span class="paper-conference-date">· Conference dates <time datetime="2016-10-03">2016-10-03</time> – <time datetime="2016-10-07">2016-10-07</time></span></p>
   <p class="paper-details">DOI <a href="https://doi.org/10.1145/2973750.2985246" target="_blank" rel="noopener">10.1145/2973750.2985246</a></p>
   <p class="paper-details">The 22nd Annual International Conference on Mobile Computing and Networking, New York, USA, 3 October-7 October, 2016; Pages 415–416.</p>
 
@@ -1421,5 +1432,6 @@
 	<div class="outer"></div>
 	<a class="backtop" href="#top" aria-label="Back to top">↑ Top</a>
 <script src="./js/publications.js" defer></script>
+<script src="./js/private-stats.js" defer></script>
 </body>
 </html>
