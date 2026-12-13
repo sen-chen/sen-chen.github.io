@@ -799,7 +799,7 @@ body.sc.sc-home #about .grid2{
 body.sc.sc-home #about .card{
         padding: .5rem 0;
 }
-body.sc.sc-en #about p.prose{
+body.sc.sc-home #about p.prose{
         text-align: justify;
         text-justify: inter-word;
 }
