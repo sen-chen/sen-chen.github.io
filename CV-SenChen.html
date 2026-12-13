@@ -269,6 +269,7 @@ ul
   .cv-live-publications > li:before { position:absolute; left:10px; top:16px; color:#64748b; content:counter(cv-paper) "."; font-size:.95rem; font-variant-numeric:tabular-nums; }
   .cv-publication-heading { margin:0 0 3px; font-size:1.08rem; font-weight:600; line-height:1.5; }
   .cv-publication-venue { display:block; color:#53657d; font-size:.9rem; line-height:1.45; }
+  .cv-publication-award { display:inline-block; margin-top:.35rem; padding:.18rem .46rem; border-radius:5px; background:#fff7e6; color:#805416; font-size:.78rem; line-height:1.5; }
   .cv-publication-authors { margin:3px 0 0 !important; color:#566273; font-size:.94rem !important; line-height:1.5 !important; }
   .cv-live-publications .cv-publication-heading a { color:#164e86; }
   @media(max-width:700px) {
@@ -281,7 +282,7 @@ ul
 </style>
 
 <style>
-  .cv-section-service .cv-section-content h2 { margin:1.35rem 0 .55rem; color:#164e86; font-size:1.18rem; }
+  .cv-section-service .cv-section-content h2 { margin:1.35rem 0 .55rem; color:#164e86 !important; font:700 1.16rem/1.6 "EB Garamond",Georgia,"Times New Roman",serif !important; }
   .cv-service-list { margin:.35rem 0 1.15rem; padding-left:1.45rem; }
   .cv-service-list li { margin:.28rem 0; padding-left:.15rem; font-size:1.04rem; line-height:1.5; }
   .cv-bio { margin:0 0 .85rem !important; font-size:1.16rem !important; line-height:1.67 !important; }
@@ -918,6 +919,29 @@ line-height:110%'><i><span lang=EN-US>Association for Science and Technology&nbs
       awardSection.replaceChildren(awardList);
     }
     var publicationsContent = root.querySelector('.cv-section-publications .cv-section-content');
+    var awardPaperTitles = [
+      'Towards Understanding and Characterizing Vulnerabilities in Intelligent Connected Vehicles through Real-World Exploits',
+      'Static Application Security Testing (SAST) Tools for Smart Contracts: How Far Are We?',
+      'EndWatch: A Practical Method for Detecting Non-Termination in Real-World Software',
+      'Compatible Remediation on Vulnerabilities from Third-Party Libraries for Java Projects',
+      'Has My Release Disobeyed Semantic Versioning? Static Detection Based On Semantic Differencing',
+      'ATVHunter: Reliable Version Detection of Third-Party Libraries for Vulnerability Identification in Android Applications',
+      'Large-Scale Analysis of Framework-Specific Exceptions in Android Apps'
+    ];
+    var awardLabel = document.documentElement.lang.toLowerCase().indexOf('zh') === 0 ? '杰出论文奖' : 'Distinguished Paper Award';
+    function addAwardBadge(item) {
+      var badge = document.createElement('span');
+      badge.className = 'cv-publication-award';
+      var star = document.createElement('span');
+      star.setAttribute('aria-hidden', 'true');
+      star.textContent = '☆';
+      badge.append(star, document.createTextNode(' ' + awardLabel));
+      item.appendChild(badge);
+    }
+    root.querySelectorAll('.cv-static-publications > li').forEach(function (item) {
+      var heading = item.querySelector('.cv-publication-heading');
+      if (heading && awardPaperTitles.some(function (title) { return heading.textContent.trim() === title; })) addAwardBadge(item);
+    });
     if (publicationsContent && window.fetch) {
       window.fetch('./pubs.html').then(function (response) {
         if (!response.ok) throw new Error('Publications page is unavailable');
@@ -958,6 +982,7 @@ line-height:110%'><i><span lang=EN-US>Association for Science and Technology&nbs
           var authorsNode = paper.querySelector('.paper-authors');
           if (authorsNode) authors.innerHTML = authorsNode.innerHTML;
           item.append(venue, authors, heading);
+          if (paper.getAttribute('data-award') === 'true') addAwardBadge(item);
           list.appendChild(item);
         });
         publicationsContent.replaceChildren(list);
