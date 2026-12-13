@@ -17,7 +17,10 @@
     { source: '电子科技大学（GFKGJ）', category: '纵向外协', property: '横向', role: '主持', name: '项目名称占位符', id: '项目编号占位符', funding: 55, period: '2026-02-01 至 2026-06-30', status: 'completed' },
     { source: '天津市科技局', category: '天津市科技发展重大专项项目', property: '纵向', role: '课题负责人', name: '移动应用智能检测分析技术研究', id: '25ZXSFSN00140', funding: 20, period: '2026-03-31 至 2028-09-30', status: 'active' },
     { source: '科技部', category: '国家重点研发计划（前沿科技创新专项）', property: '纵向', role: '子课题负责人', name: '项目名称占位符', id: '项目编号占位符', funding: 45, period: '2026-04-30 至 2027-01-31', status: 'active' },
-    { source: '华为', category: '校企合作', property: '横向', role: '负责人', name: 'AI智能体恶意Skills安全检测关键技术研究', id: 'TC20261026038', funding: 126.072, period: '2026-11-26 至 2027-05-26', status: 'active' }
+    { source: '华为', category: '校企合作', property: '横向', role: '负责人', name: 'AI智能体恶意Skills安全检测关键技术研究', id: 'TC20261026038', funding: 126.072, period: '2026-11-26 至 2027-05-26', status: 'active' },
+    { source: '教育部', category: '双一流建设（科技创新领军人才培育“攀登计划”）', level: '校级', property: '纵向', role: '负责人', name: '开源软件漏洞验证技术', id: '2024XPD-0001', funding: 40, period: '2024-01-01 至 2026-12-31', status: 'active' },
+    { source: '天津大学', category: '英才计划科研启动经费', level: '校内', property: '纵向', role: '负责人', name: '软件供应链安全', id: '206173', funding: 50, period: '2020-11-26 至 2025-04-23', status: 'completed' },
+    { source: '南开大学', category: '百青计划科研启动经费', level: '校内', property: '纵向', role: '负责人', name: '软件供应链安全关键技术研究', id: '9920250022', funding: 50, period: '2025-04-23 至 2028-04-23', status: 'active' }
   ];
 
   var unlock = document.getElementById('project-dashboard-unlock');
@@ -61,7 +64,9 @@
       var title = document.createElement('h3');
       title.textContent = project.name || '未命名项目';
       card.appendChild(title);
+      addField(card, '项目来源', project.source);
       addField(card, '项目类别', project.category);
+      addField(card, '项目级别', project.level);
       addField(card, '项目属性', project.property);
       addField(card, '项目来源/计划', project.program);
       addField(card, '项目编号', project.id);
