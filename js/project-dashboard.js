@@ -21,7 +21,8 @@
     { source: '教育部', category: '双一流建设（科技创新领军人才培育“攀登计划”）', level: '校级', property: '纵向', role: '负责人', name: '开源软件漏洞验证技术', id: '2024XPD-0001', funding: 40, period: '2024-01-01 至 2026-12-31', status: 'active' },
     { source: '天津大学', category: '英才计划科研启动经费', level: '校内', property: '纵向', role: '负责人', name: '软件供应链安全', id: '206173', funding: 50, period: '2020-11-26 至 2025-04-23', status: 'completed' },
     { source: '南开大学', category: '百青计划科研启动经费', level: '校内', property: '纵向', role: '负责人', name: '软件供应链安全关键技术研究', id: '9920250022', funding: 50, period: '2025-04-23 至 2028-04-23', status: 'active' },
-    { source: 'JKW', category: 'GF科技基础加强计划重U基金项目', property: '纵向', role: '课题负责人', name: '项目名称占位符', id: '项目编号占位符', funding: 439.5, period: '2026-12 至 2030-11', status: 'active' }
+    { source: 'JKW', category: 'GF科技基础加强计划重U基金项目', property: '纵向', role: '课题负责人', name: '项目名称占位符', id: '项目编号占位符', funding: 439.5, period: '2026-12 至 2030-11', status: 'active' },
+    { source: '中央网信办', category: '网信优秀人才（网络安全领域）', property: '纵向', role: '负责人', name: 'OpenHarmony操作系统DNS缓存投毒漏洞分析与验证', id: '项目编号占位符', funding: 10, period: '2026-12 至 2027-11', status: 'active' }
   ];
 
   var unlock = document.getElementById('project-dashboard-unlock');
