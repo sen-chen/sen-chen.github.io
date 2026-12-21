@@ -25,32 +25,80 @@
       .filter(Boolean);
   }
 
-  function countStats() {
-    var counts = { soloFirst: 0, coFirst: 0, soloCorresponding: 0, coCorresponding: 0 };
-    papersRoot.querySelectorAll('.paper').forEach(function (paper) {
-      var venue = paper.querySelector('.paper-venue');
-      if (!venue || !/CCF-A|SCI-Q1/.test(venue.textContent) || !/Research Paper/.test(venue.textContent)) return;
+  // Keep the full list even when the search UI detaches filtered papers.
+  var papers = Array.from(papersRoot.querySelectorAll('.paper'));
+  var categories = [
+    ['CCF-A research', /CCF-A Research Paper/i],
+    ['SCI-Q1 research', /SCI-Q1 Research Paper/i],
+    ['Workshop', /Workshop/i],
+    ['Companion', /Companion Paper/i],
+    ['Demo', /Demo Paper/i],
+    ['SEIP', /SEIP Paper/i],
+    ['Industry track', /Industry Track/i],
+    ['Poster', /Poster Paper/i],
+    ['CCF-B', /CCF-B/i],
+    ['CCF-C', /CCF-C/i],
+    ['Preprint', /^Preprint/i],
+    ['Other', /.*/]
+  ];
+
+  function breakdown(label, group) {
+    var counts = {
+      'Solo first author': 0,
+      'Co-first author': 0,
+      'Solo corresponding author': 0,
+      'Co-corresponding author': 0
+    };
+    group.forEach(function (paper) {
       var authors = authorsFor(paper);
-      var senIndex = authors.findIndex(isSenChen);
-      if (senIndex < 0) return;
-      var sen = authors[senIndex];
-      var firstTagged = /<sup>\s*#\s*<\/sup>/.test(sen);
-      if (senIndex === 0) {
-        if (firstTagged) counts.coFirst += 1;
-        else counts.soloFirst += 1;
-      } else if (firstTagged) {
-        counts.coFirst += 1;
-      }
-      var correspondingCount = authors.filter(function (author) { return /\*/.test(author); }).length;
-      if (/\*/.test(sen)) {
-        if (correspondingCount > 1) counts.coCorresponding += 1;
-        else counts.soloCorresponding += 1;
+      var index = authors.findIndex(isSenChen);
+      if (index < 0) return;
+      var sen = authors[index];
+      if (sen.includes('#')) counts['Co-first author']++;
+      else if (index === 0) counts['Solo first author']++;
+      if (sen.includes('*')) {
+        var corresponding = authors.filter(function (name) { return name.includes('*'); });
+        counts[corresponding.length > 1 ? 'Co-corresponding author' : 'Solo corresponding author']++;
       }
     });
-    document.getElementById('stats-solo-first').textContent = counts.soloFirst;
-    document.getElementById('stats-co-first').textContent = counts.coFirst;
-    document.getElementById('stats-solo-corresponding').textContent = counts.soloCorresponding;
-    document.getElementById('stats-co-corresponding').textContent = counts.coCorresponding;
+    var details = document.createElement('details');
+    var summary = document.createElement('summary');
+    summary.textContent = label;
+    var total = document.createElement('strong');
+    total.textContent = group.length;
+    summary.appendChild(total);
+    details.appendChild(summary);
+    var list = document.createElement('ul');
+    Object.keys(counts).forEach(function (role) {
+      var item = document.createElement('li');
+      item.textContent = role + ': ' + counts[role];
+      list.appendChild(item);
+    });
+    details.appendChild(list);
+    return details;
+  }
+
+  function countStats() {
+    var groups = new Map();
+    var research = [];
+    papers.forEach(function (paper) {
+      var venue = paper.querySelector('.paper-venue');
+      var text = venue ? venue.textContent : '';
+      var label = categories.find(function (entry) { return entry[1].test(text); })[0];
+      if (!groups.has(label)) groups.set(label, []);
+      groups.get(label).push(paper);
+      if (/CCF-A|SCI-Q1/.test(text) && /Research Paper/.test(text)) research.push(paper);
+    });
+    document.getElementById('stats-total').textContent = papers.length;
+    document.getElementById('stats-research').replaceChildren(
+      breakdown('CCF-A / SCI-Q1 research papers', research)
+    );
+    var types = document.getElementById('stats-types');
+    types.replaceChildren();
+    categories.forEach(function (entry) {
+      var label = entry[0];
+      if (groups.has(label)) types.appendChild(breakdown(label, groups.get(label)));
+    });
   }
 
   unlockButton.addEventListener('click', function () {

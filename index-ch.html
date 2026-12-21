@@ -58,13 +58,13 @@
 
 						<p>
 							陈森，教授，博导，南开百青，担任<a href="https://ndst.nankai.edu.cn/main.htm">天津市网络与数据安全技术重点实验室副主任</a>，网络空间安全学会青工委副秘书长，南开大学软件安全实验室（<a href="https://nksseclab.github.io" target="_blank" rel="noreferrer">NKSSecLab</a>）创始人兼负责人，<a href="https://cyber.nankai.edu.cn/2021/0323/c37288a575905/page.htm" target="_blank" rel="noopener noreferrer">刘哲理老师</a>科研团队骨干成员。
-							荣获<strong>软件领域2026年职业生涯早期研究者奖</strong>，（ACM SIGSOFT Early Career Researcher Award，<strong>亚洲/国内高校首位，全球遴选1~2位/年</strong>），入选2024年中央网信办网信优秀人才（网络安全领域）。
-							曾于2021—2024年在<a href="https://www.tju.edu.cn/" target="_blank" rel="noreferrer">天津大学</a>担任长聘副教授、研究员。此前，曾在新加坡南洋理工大学（NTU）从事科研助理教授工作，合作导师为 <a href="https://personal.ntu.edu.sg/liuyang/" target="_blank" rel="noreferrer">Yang Liu（刘杨）</a> 教授。
+							荣获<strong>软件领域2026年职业生涯早期研究者奖</strong>（ACM SIGSOFT Early Career Researcher Award，<strong>亚洲高校首位，全球遴选1~2位/年</strong>），入选2024年中央网信办网信优秀人才（网络安全领域）。
+							此前，曾在新加坡南洋理工大学（NTU）从事科研助理教授工作，合作导师为 <a href="https://personal.ntu.edu.sg/liuyang/" target="_blank" rel="noreferrer">Yang Liu（刘杨）</a> 教授。
 						</p>
 						<p>
 							<!-- 指导学生获得全国”互联网+”和挑战杯全国金奖各1项，参编《安全软件工程》教材1部。 -->
-							研究领域为软件安全，主要研究方向为<strong>软件供应链安全和多源异构软件成分安全</strong>。
-							发表网络安全和软件工程领域包括IEEE S&P、CCS、USENIX Security、ICSE、FSE等论文100余篇，获得<strong>CCF-A类国际会议杰出论文奖7项</strong>。
+							研究领域为软件安全，主要研究方向为<strong>软件供应链安全，聚焦多源异构软件成分安全</strong>。
+							发表网络安全和软件工程领域包括IEEE S&P、CCS、USENIX Security、ICSE、FSE等论文70余篇，获得<strong>CCF-A类国际会议杰出论文奖7项</strong>。
 							<button type="button" class="project-secret-trigger" id="project-dashboard-unlock">承担</button>国家重点研发计划项目任务多项、装发预研（基础类项目）课题、国自科面上项目、青年项目、天津市科技发展重大专项项目课题、CCF-华为胡杨林基金项目（系统软件专项）、华为终端校企合作项目多项，
 							研究工作在<strong>国家部委、国家电网、中国汽车研究中心、华为</strong>等单位或企业应用，参与获得2020年度天津市科技进步一等奖。
 
@@ -216,6 +216,22 @@
 		<h2>承担项目统计与明细</h2>
 		<p>项目总数：<strong id="project-total">0</strong>　进行中：<strong id="project-active">0</strong>　已完成：<strong id="project-completed">0</strong></p>
 		<p>经费合计（万元）：<strong id="project-funding-total">0</strong>　纵向：<strong id="project-funding-vertical">0</strong>　横向：<strong id="project-funding-horizontal">0</strong></p>
+		<label>分类统计
+			<select id="project-grouping">
+				<option value="category">项目类别</option>
+				<option value="property">项目属性（纵向 / 横向）</option>
+				<option value="source">项目来源</option>
+				<option value="role">承担角色</option>
+			</select>
+		</label>
+		<div class="project-breakdown">
+			<table aria-label="项目分类统计">
+				<thead><tr><th>分组</th><th>总数</th><th>进行中</th><th>已完成</th><th>经费（万元）</th></tr></thead>
+				<tbody id="project-groups"></tbody>
+			</table>
+		</div>
+		<h3>项目明细</h3>
+		<p class="small">按获批时间倒序排列，未录入获批时间的项目按项目开始时间排序。</p>
 		<div id="project-list" class="project-list" aria-live="polite"></div>
 		<p class="small">项目数据在 js/project-dashboard.js 的 PROJECTS 列表中维护；统计会根据项目状态自动更新。</p>
 		<button type="button" id="project-dashboard-lock">隐藏项目统计</button>
@@ -226,9 +242,9 @@
 		<hr />
 
 		<footer class="footer">
-			<div>
+			<!-- <div>
 				<a href="https://mapmyvisitors.com/web/1c7td" title="访问统计"><img alt="访客地图" loading="lazy" src="https://mapmyvisitors.com/map.png?d=GQehChqYta6bSPGWPNs6x1RFGpPKYzCsYVG3OepV1Q8&amp;cl=ffffff"></a>
-			</div>
+			</div> -->
 			<div class="small">©2026 Sen Chen. All rights reserved.</div>
 		</footer>
 	</div>

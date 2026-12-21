@@ -1030,8 +1030,19 @@ body.sc.sc-pubs .private-stats button[hidden]{
 body.sc.sc-pubs #private-stats-panel h2{
 	margin-top: 0;
 }
+body.sc.sc-pubs #private-stats-panel summary{
+	cursor: pointer;
+	padding: .55rem 0;
+	border-bottom: 1px solid #c9c4bb;
+}
+body.sc.sc-pubs #private-stats-panel summary strong{
+	float: right;
+	margin-left: .5rem;
+	font-variant-numeric: tabular-nums;
+}
 body.sc.sc-pubs #private-stats-panel ul{
 	padding-left: 1.25rem;
+	margin: .5rem 0 1rem;
 }
 body.sc.sc-home #project-dashboard{
 	margin-top: 1rem;
@@ -1072,6 +1083,26 @@ body.sc.sc-home #project-dashboard-panel{
 	border: 1px solid #c9c4bb;
 	border-radius: 0.35rem;
 	background: rgba(255,255,255,0.65);
+}
+.project-breakdown{
+	overflow-x: auto;
+	margin: .75rem 0 1.5rem;
+}
+.project-breakdown table{
+	width: 100%;
+	border-collapse: collapse;
+	font-variant-numeric: tabular-nums;
+}
+.project-breakdown :is(th, td){
+	padding: .5rem;
+	border-bottom: 1px solid #c9c4bb;
+	text-align: right;
+	white-space: nowrap;
+}
+.project-breakdown th:first-child{
+	min-width: 9rem;
+	text-align: left;
+	white-space: normal;
 }
 body.sc.sc-home .project-card{
 	margin: 1rem 0;

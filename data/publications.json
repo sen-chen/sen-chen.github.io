@@ -60,6 +60,35 @@
       "topics": ["supply-chain", "analysis"]
     },
     {
+      "id": "paper-inquiry-not-knowing",
+      "title": "Inquiry Begins in Not-Knowing: Using Scaffolding Experiences to Correct Software Vulnerability Data",
+      "authorsHtml": "Yuxin Zhang<sup>#</sup>, Chengwei Liu<sup>#</sup>, Yang Liu, and <strong>Sen Chen*</strong>",
+      "venue": "ICSE 2027, CCF-A Research Paper",
+      "details": "Accepted for presentation at the 49th IEEE/ACM International Conference on Software Engineering (ICSE 2027).",
+      "acceptanceYear": 2027,
+      "publicationYear": 2027,
+      "href": null,
+      "award": null,
+      "topics": [
+        "analysis",
+        "software"
+      ]
+    },
+    {
+      "id": "paper-harmonyconguard",
+      "title": "HarmonyConGuard: A DevEco Studio Plugin for HarmonyOS Concurrency Bug Detection",
+      "authorsHtml": "Renchao Chai, <strong>Sen Chen*</strong>, Ziyue Shi, Wenjing Dang, and Li Li",
+      "venue": "IDE 2027, ICSE Workshop Paper",
+      "details": "Accepted for publication at the IDE Workshop at ICSE 2027.",
+      "acceptanceYear": 2027,
+      "publicationYear": 2027,
+      "href": null,
+      "award": null,
+      "topics": [
+        "analysis"
+      ]
+    },
+    {
       "id": "paper-llm-app-supply-chain",
       "title": "Towards Characterizing the Supply Chain and Risks of Large Language Model Applications",
       "authorsHtml": "Yujie Ma, Lili Quan, Xiaofei Xie, Qiang Hu, Jiongchi Yu, Yao Zhang, Hao Liu, <strong>Sen Chen</strong>, and Yves Le Traon",
@@ -125,7 +154,7 @@
       "doi": "10.1145/3844178.3844647",
       "title": "Vulnerability Proof-of-Concepts in Software Supply Chain: Real-World Usage Scenarios from the Perspective of Migration",
       "authorsHtml": "Wenjing Dang, Xiaohong Li, and <strong>Sen Chen*</strong>",
-      "venue": "SWGeno 2026, CCF-A Workshop",
+      "venue": "SWGeno 2026, ASE Workshop Paper",
       "details": "",
       "acceptanceYear": 2026,
       "publicationYear": null,
@@ -141,7 +170,7 @@
       "doi": "10.1145/3844178.3844648",
       "title": "Seeing the Forest: A Taxonomy-Guided Analysis and Improvement of Malicious PyPI Package Detectors",
       "authorsHtml": "Zibo Liu, Junjie Wang, and <strong>Sen Chen*</strong>",
-      "venue": "SWGeno 2026, CCF-A Workshop",
+      "venue": "SWGeno 2026, ASE Workshop Paper",
       "details": "",
       "acceptanceYear": 2026,
       "publicationYear": null,
@@ -346,7 +375,7 @@
       "doi": "10.1109/ASEW67777.2025.00028",
       "title": "DroidNative: A Greedy-Constructed Large-Scale Indexing for Android Native Libraries",
       "authorsHtml": "Shiyang Zhang, Chengwei Liu, <strong>Sen Chen<sup>*</sup></strong>, Lyuye Zhang, and Yang Liu",
-      "venue": "A-Mobile 2025, CCF-A Workshop",
+      "venue": "A-Mobile 2025, ASE Workshop Paper",
       "details": "ASE 2025 Workshop on Automated Software Engineering for Mobile Platforms (A-Mobile), 2025, Pages: 95–98.",
       "acceptanceYear": 2025,
       "publicationYear": null,
@@ -517,7 +546,7 @@
       "doi": "10.1109/APR66717.2025.00010",
       "title": "Towards Unveiling Vulnerability Remediation Tactics from OSS Community",
       "authorsHtml": "Lyuye Zhang, Jiahui Wu, Chengwei Liu, Kaixuan Li, <strong>Sen Chen</strong>, and Yang Liu",
-      "venue": "APR 2025, CCF-A Workshop",
+      "venue": "APR 2025, ICSE Workshop Paper",
       "details": "Ottawa, Ontario, Canada, The 6th International Workshop on Automated Program Repair, In conjunction with 47th International Conference on Software Engineering (ICSE 2025), Pages: 35–39.",
       "acceptanceYear": 2025,
       "publicationYear": null,
