@@ -1084,6 +1084,40 @@ body.sc.sc-home #project-dashboard-panel{
 	border-radius: 0.35rem;
 	background: rgba(255,255,255,0.65);
 }
+#project-dashboard-panel > label{
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: .5rem .85rem;
+	width: fit-content;
+}
+#project-grouping{
+	appearance: none;
+	box-sizing: border-box;
+	max-width: 100%;
+	min-width: 0;
+	padding: .48em 2.4em .48em .85em;
+	border: 1px solid #a6b9ca;
+	border-radius: .5em;
+	background: #f5f9fd url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23285073' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right .8em center / 1em;
+	color: #204d73;
+	font: 500 .82em/1.4 "Microsoft YaHei", "PingFang SC", sans-serif;
+	cursor: pointer;
+}
+#project-grouping:hover{
+	border-color: #517ea4;
+	background-color: #edf5fc;
+}
+#project-grouping:focus-visible{
+	outline: 2px solid #376b98;
+	outline-offset: 2px;
+}
+@media (forced-colors: active){
+	#project-grouping{
+		appearance: auto;
+		background-image: none;
+	}
+}
 .project-breakdown{
 	overflow-x: auto;
 	margin: .75rem 0 1.5rem;
