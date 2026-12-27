@@ -1,10 +1,6 @@
 (function () {
   'use strict';
 
-  // Keep this password in sync with js/private-stats.js.
-  // Passwords in static-site JavaScript are visible in the published source.
-  var ACCESS_PASSWORD = 'Tiger1314@';
-
   // Add or update project records here. status: "active" or "completed".
   // funding is in 万元; property is the source workbook's 纵向/横向 classification.
   var PROJECTS = [
@@ -125,12 +121,7 @@
   }
 
   unlock.addEventListener('click', function () {
-    var entered = window.prompt('请输入项目统计密码：');
-    if (entered === null) return;
-    if (entered !== ACCESS_PASSWORD) {
-      window.alert('密码错误。');
-      return;
-    }
+    if (!confirmDashboardAccess('项目')) return;
     renderProjects();
     section.hidden = false;
     panel.hidden = false;

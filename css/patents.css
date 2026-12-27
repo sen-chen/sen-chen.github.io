@@ -1,0 +1,35 @@
+button.patent-trigger {
+  all: unset;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.patent-trigger:focus-visible { outline: 2px solid currentColor; }
+.patent-panel {
+  box-sizing: border-box;
+  margin: 2rem 0;
+  scroll-margin-top: 5rem;
+  padding: clamp(12px, 4vw, 24px);
+  border: 1px solid #c9c4bb;
+  border-radius: 12px;
+  color: #20394a;
+  font: 16px/1.6 system-ui, sans-serif;
+}
+.patent-panel[hidden] { display: none; }
+.patent-panel > button:first-child { float: right; }
+.patent-panel > p { clear: both; }
+.patent-list article { border-top: 1px solid #dae5ea; padding: 1rem 0; overflow-wrap: anywhere; }
+.patent-list h4 { margin: 0 0 .5rem; color: #204d73; font-size: 1.05rem; }
+.patent-panel h2 { margin: 0; font: bold 20px/1.6 system-ui, sans-serif; }
+.patent-panel :is(button, select) {
+  padding: 4px 8px;
+  background: white;
+  color: #175d61;
+  border: 1px solid #bacdd1;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.patent-panel table { width: 100%; margin-top: 1em; border-collapse: collapse; font-size: 14px; }
+.patent-panel :is(th, td) { padding: 7px 4px; border-bottom: 1px solid #dae5ea; text-align: center; }
+.patent-panel thead { background: #edf5f5; white-space: nowrap; }
+.patent-panel th:first-child { text-align: left; }
+@media print { .patent-panel { display: none; } }
