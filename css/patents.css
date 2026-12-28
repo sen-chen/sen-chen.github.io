@@ -17,6 +17,17 @@ button.patent-trigger {
 .patent-panel[hidden] { display: none; }
 .patent-panel > button:first-child { float: right; }
 .patent-panel > p { clear: both; }
+.patent-panel .patent-payment {
+  margin: .5rem 0;
+  padding: .5rem .75rem;
+  border-left: 4px solid currentColor;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #175d61;
+  background: #edf5f5;
+}
+.patent-panel .patent-payment.soon { color: #884500; background: #fff2d5; }
+.patent-panel .patent-payment.urgent { color: #a12020; background: #ffebeb; }
 .patent-list article { border-top: 1px solid #dae5ea; padding: 1rem 0; overflow-wrap: anywhere; }
 .patent-list h4 { margin: 0 0 .5rem; color: #204d73; font-size: 1.05rem; }
 .patent-panel h2 { margin: 0; font: bold 20px/1.6 system-ui, sans-serif; }
