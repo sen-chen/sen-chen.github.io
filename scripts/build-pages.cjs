@@ -37,20 +37,23 @@ function fundingDetails(paper) {
   return `<details class="paper-funding"><summary>Funding</summary><div class="paper-funding-content">${content}</div></details>`;
 }
 const conferenceByPaper = new Map();
-for (const [start, end, source, paperIds] of conferences) {
+for (const [start, end, source, paperIds, location, tentative = false] of conferences) {
+  if (!start || !location?.trim() || (end && end < start)) {
+    throw new Error(`Missing location or invalid conference dates: ${paperIds}`);
+  }
   for (const suffix of paperIds) {
     const id = `paper-${suffix}`;
     if (!seen.has(id) || conferenceByPaper.has(id)) throw new Error(`Invalid conference date entry: ${id}`);
-    conferenceByPaper.set(id, { start, end, source });
+    conferenceByPaper.set(id, { start, end, source, location, tentative });
   }
 }
 function conferenceDate(paper) {
   const event = conferenceByPaper.get(paper.id);
   if (!event) return '';
-  const { start, end, source } = event;
+  const { start, end, source, location, tentative } = event;
   const date = `<time datetime="${escape(start)}">${escape(start)}</time>`;
   const range = end ? `${date} – <time datetime="${escape(end)}">${escape(end)}</time>` : date;
-  return ` <span class="paper-conference-date">· Conference dates ${range}${source ? ` · ${link(source, 'Schedule ↗')}` : ''}</span>`;
+  return ` <span class="paper-conference-date">· ${escape(location)} · ${range}${tentative ? ' (tentative)' : ''}${source ? ` · ${link(source, 'Schedule ↗')}` : ''}</span>`;
 }
 function article(paper) {
   const year = paper.publicationYear || paper.acceptanceYear;
