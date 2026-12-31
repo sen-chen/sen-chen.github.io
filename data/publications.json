@@ -313,15 +313,14 @@
       "title": "Scratching the Iceberg: Unveiling the Outdated Third-Party Native Libraries in Android Apps",
       "authorsHtml": "Shiyang Zhang, Chengwei Liu<sup>*</sup>, <strong>Sen Chen<sup>*</sup></strong>, Lyuye Zhang, and Yang Liu",
       "venue": "SANER 2026, CCF-B",
-      "details": "",
+      "details": "2026 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), Pages: 434–444.",
       "acceptanceYear": 2026,
-      "publicationYear": null,
+      "publicationYear": 2026,
       "href": "./pdf/C60-SANER2026-Scratching the Iceberg Unveiling the Outdated Third-Party Native Libraries in Android Apps.pdf",
       "award": null,
       "topics": [
         "supply-chain"
-      ],
-      "versionNote": "Author manuscript PDF · publisher PDF unavailable"
+      ]
     },
     {
       "id": "paper-j23",
